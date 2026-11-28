@@ -1,6 +1,7 @@
 __pycache__/
 *.py[cod]
 *.pyo
+*.blend1
 .venv/
 venv/
 .env

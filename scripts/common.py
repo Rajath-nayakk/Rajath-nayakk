@@ -129,6 +129,7 @@ def save_optimized_gif(
     colors: int = 256,
     dither: Image.Dither = Image.Dither.NONE,
     global_palette: bool = False,
+    delta_tolerance: int = 0,
 ) -> Path:
     """Quantize RGB frames cleanly and write an optimized looping GIF."""
     if not frames:
@@ -136,18 +137,45 @@ def save_optimized_gif(
 
     quantized: list[Image.Image] = []
     if global_palette:
-        # Build a shared palette from the richest frame (typically final sharp frame) + mid-frame
+        # Build a shared palette sampling mid, 82% (peak portrait reveal), and last frames
         sample_w = frames[0].width
         sample_h = frames[0].height
         mid = frames[len(frames) // 2].convert("RGB")
+        peak = frames[min(len(frames) - 1, int(len(frames) * 0.82))].convert("RGB")
         last = frames[-1].convert("RGB")
-        composite = Image.new("RGB", (sample_w, sample_h * 2))
-        composite.paste(last, (0, 0))
+        composite = Image.new("RGB", (sample_w, sample_h * 3))
+        composite.paste(peak, (0, 0))
         composite.paste(mid, (0, sample_h))
-        master_pal = composite.quantize(colors=colors, method=Image.Quantize.MEDIANCUT, dither=dither)
-        for frame in frames:
-            rgb = frame.convert("RGB") if frame.mode != "RGB" else frame
-            quantized.append(rgb.quantize(palette=master_pal, dither=dither))
+        composite.paste(last, (0, sample_h * 2))
+        q_colors = min(255, colors) if delta_tolerance > 0 else colors
+        master_pal = composite.quantize(colors=q_colors, method=Image.Quantize.MEDIANCUT, dither=dither)
+        pal_bytes = master_pal.getpalette() or []
+        if delta_tolerance > 0:
+            # Pad palette to 768 bytes and reserve index 255 as transparent skip
+            if len(pal_bytes) < 768:
+                pal_bytes = pal_bytes + [0] * (768 - len(pal_bytes))
+
+        prev_shown_rgb: np.ndarray | None = None
+        for idx, frame in enumerate(frames):
+            rgb_img = frame.convert("RGB") if frame.mode != "RGB" else frame
+            q = rgb_img.quantize(palette=master_pal, dither=dither)
+            if delta_tolerance > 0:
+                q_arr = np.array(q, dtype=np.uint8)
+                # Reconstruct exact palette RGB of this quantized frame
+                lut = np.array(pal_bytes[:768], dtype=np.int16).reshape(256, 3)
+                cur_q_rgb = lut[q_arr]
+                if prev_shown_rgb is not None:
+                    unchanged = np.max(np.abs(cur_q_rgb - prev_shown_rgb), axis=2) <= delta_tolerance
+                    # Keep canvas pixels where unchanged via transparency index 255
+                    q_out = np.where(unchanged, np.uint8(255), q_arr)
+                    # Track what is actually visible on canvas after frame idx
+                    prev_shown_rgb = np.where(unchanged[:, :, None], prev_shown_rgb, cur_q_rgb)
+                else:
+                    q_out = q_arr
+                    prev_shown_rgb = cur_q_rgb
+                q = Image.fromarray(q_out, mode="P")
+                q.putpalette(pal_bytes[:768])
+            quantized.append(q)
         disposal = 1
     else:
         for frame in frames:
@@ -157,15 +185,17 @@ def save_optimized_gif(
         disposal = 2
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    quantized[0].save(
-        output_path,
-        save_all=True,
-        append_images=quantized[1:],
-        duration=durations_ms,
-        loop=0,
-        optimize=True,
-        disposal=disposal,
-    )
+    save_kwargs: dict[str, Any] = {
+        "save_all": True,
+        "append_images": quantized[1:],
+        "duration": durations_ms,
+        "loop": 0,
+        "optimize": True,
+        "disposal": disposal,
+    }
+    if global_palette and delta_tolerance > 0:
+        save_kwargs["transparency"] = 255
+    quantized[0].save(output_path, **save_kwargs)
     size_kb = output_path.stat().st_size / 1024.0
     print(f"[GIF] Saved {output_path.relative_to(ROOT_DIR)} ({len(frames)} frames, {size_kb:.1f} KB)")
     return output_path

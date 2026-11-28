@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/animations/identity-reconstruction.gif" alt="ENGINEER.OS — Cinematic pixel reconstruction of Rajath Nayak's profile identity" width="100%" />
+  <img src="assets/animations/identity-fabrication-3d.gif" alt="ENGINEER.OS V2 — Cinematic 3D voxel fabrication of Rajath Nayak's professional identity" width="100%" />
   <br/>
-  <sub>ENGINEER.OS v1.0 &middot; <a href="assets/banners/identity-reconstruction-static.png">Static PNG Fallback</a> &middot; <a href="DOCUMENTATION.md">Architecture Docs</a></sub>
+  <sub>ENGINEER.OS v2.0 &middot; Real 3D Blender Fabrication &middot; <a href="assets/animations/identity-fabrication-3d-static.png">Static PNG Fallback</a> &middot; <a href="DOCUMENTATION.md">Architecture Docs</a></sub>
 </div>
 
 <br/>

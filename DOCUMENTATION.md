@@ -11,7 +11,9 @@ Rajath-nayakk/
 │   └── original-README.md                     # Exact backup of original README.md
 ├── assets/
 │   ├── animations/
-│   │   ├── identity-reconstruction.gif        # 12s pixel-block reconstruction of real avatar
+│   │   ├── identity-fabrication-3d.gif        # 16s Blender 3D voxel fabrication of real portrait
+│   │   ├── identity-fabrication-3d-static.png # Static PNG fallback for 3D fabrication hero
+│   │   ├── identity-reconstruction.gif        # V1 pixel-block reconstruction archive
 │   │   ├── terminal-boot.gif                  # Developer shell boot & telemetry sequence
 │   │   ├── engineering-circuit.gif            # Symmetrical 11-domain processor architecture
 │   │   ├── contribution-circuit.gif           # Real GitHub contribution PCB visualization
@@ -23,7 +25,9 @@ Rajath-nayakk/
 │   │   ├── engineering-timeline.svg           # Academic & engineering timeline
 │   │   └── section-divider-circuit.svg        # Animated PCB section divider
 │   ├── identity/
-│   │   ├── avatar-original.png                # Downloaded original GitHub avatar (460x460)
+│   │   ├── professional-portrait.jpg          # Studio portrait source for 3D voxel fabrication
+│   │   ├── identity_fabrication_3d.blend      # Editable Blender 5.2 3D fabrication scene
+│   │   ├── avatar-original.png                # Downloaded GitHub avatar (460x460)
 │   │   ├── digital-identity-card.gif          # Animated engineering credential card
 │   │   └── digital-identity-card-static.png   # Static PNG fallback for identity card
 │   ├── projects/
@@ -35,7 +39,9 @@ Rajath-nayakk/
 │       └── github-data.json                   # Cached verified GitHub telemetry
 ├── scripts/
 │   ├── common.py                              # Palette, font loader, GIF optimizer, GitHub fetcher
-│   ├── generate_identity.py                   # Hero reconstruction & digital identity card
+│   ├── generate_identity.py                   # V1 reconstruction & digital identity card
+│   ├── generate_identity_3d.py                # V2 Blender 3D voxel fabrication orchestrator
+│   ├── blender_scene_3d.py                    # Blender 5.2 Geometry Nodes & EEVEE 3D scene
 │   ├── generate_terminal.py                   # Developer terminal & hex decoder GIFs
 │   ├── generate_circuit.py                    # Ecosystem PCB & contribution circuit board
 │   ├── generate_projects.py                   # Verified project SVG cards & radar chart
