@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="ENGINEER.OS System Diagnostics and RN Processor">
+  <rect width="880" height="240" rx="10" fill="#070B10"/>
+  <rect x="4" y="4" width="872" height="232" rx="9" fill="#0D141C" stroke="#24323D" stroke-width="1.5"/>
+  <text x="24" y="29" fill="#38BDF8" font-size="12" font-weight="bold" font-family="Consolas, 'DejaVu Sans Mono', monospace">SYS_DIAGNOSTICS // [RN] SILICON CORE &amp; KERNEL HEALTH</text>
+  <text x="856" y="29" text-anchor="end" fill="#39FF88" font-size="10.5" font-weight="bold" font-family="Consolas, 'DejaVu Sans Mono', monospace">MODE: NOMINAL · SIMULATED TELEMETRY</text>
+  <line x1="20" y1="42" x2="860" y2="42" stroke="#24323D" stroke-width="1"/>
+
+  <!-- Left: [RN] Digital Processor Die -->
+  <g transform="translate(46, 62)">
+    <!-- PCB pins -->
+    <line x1="22" y1="-10" x2="22" y2="140" stroke="#525F6C" stroke-width="2" stroke-dasharray="4 6"/>
+    <line x1="50" y1="-10" x2="50" y2="140" stroke="#525F6C" stroke-width="2" stroke-dasharray="4 6"/>
+    <line x1="78" y1="-10" x2="78" y2="140" stroke="#525F6C" stroke-width="2" stroke-dasharray="4 6"/>
+    <line x1="106" y1="-10" x2="106" y2="140" stroke="#525F6C" stroke-width="2" stroke-dasharray="4 6"/>
+    <line x1="-10" y1="26" x2="140" y2="26" stroke="#525F6C" stroke-width="2" stroke-dasharray="4 6"/>
+    <line x1="-10" y1="65" x2="140" y2="65" stroke="#525F6C" stroke-width="2" stroke-dasharray="4 6"/>
+    <line x1="-10" y1="104" x2="140" y2="104" stroke="#525F6C" stroke-width="2" stroke-dasharray="4 6"/>
+
+    <rect x="0" y="0" width="130" height="130" rx="10" fill="#101924" stroke="#38BDF8" stroke-width="2"/>
+    <rect x="14" y="14" width="102" height="102" rx="6" fill="#070B10" stroke="#39FF88" stroke-width="1.5">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="65" y="70" text-anchor="middle" fill="#E6EDF3" font-size="34" font-weight="bold" font-family="Consolas, 'DejaVu Sans Mono', monospace">RN</text>
+    <text x="65" y="96" text-anchor="middle" fill="#39FF88" font-size="9.5" font-weight="bold" font-family="Consolas, 'DejaVu Sans Mono', monospace">CORE_ID: 0x176</text>
+  </g>
+
+  <!-- Center Diagnostics Readout -->
+  <g font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="11">
+    <text x="224" y="76" fill="#525F6C">KERNEL_BUILD</text>
+    <text x="355" y="76" fill="#E6EDF3">ENGINEER.OS v1.0 (CSE-SCEM)</text>
+
+    <text x="224" y="102" fill="#525F6C">NODE_ORIGIN</text>
+    <text x="355" y="102" fill="#38BDF8">Mangaluru, Karnataka, IN</text>
+
+    <text x="224" y="128" fill="#525F6C">ACTIVE_BUILD</text>
+    <text x="355" y="128" fill="#E6EDF3">26 Original Repos · 5,187 Contribs/12M</text>
+
+    <text x="224" y="154" fill="#525F6C">SECURITY_BUS</text>
+    <text x="355" y="154" fill="#39FF88">ZERO_SECRETS · MINIMAL_ACTION_PERMS</text>
+
+    <text x="224" y="180" fill="#525F6C">RUNTIME_STATE</text>
+    <text x="355" y="180" fill="#39FF88" font-weight="bold">[OK] ALL SYSTEMS NOMINAL</text>
+  </g>
+
+  <!-- Right Telemetry Pulse Monitor -->
+  <rect x="640" y="60" width="218" height="148" rx="8" fill="#070B10" stroke="#24323D" stroke-width="1"/>
+  <text x="654" y="80" fill="#38BDF8" font-size="10.5" font-weight="bold" font-family="Consolas, 'DejaVu Sans Mono', monospace">SYSTEM HEARTBEAT</text>
+  <polyline points="654,126 678,126 688,108 698,144 708,96 718,136 728,126 758,126 768,112 778,140 788,126 844,126"
+            fill="none" stroke="#39FF88" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="844" cy="126" r="3.5" fill="#39FF88">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="654" y="170" fill="#8B949E" font-size="10" font-family="Consolas, 'DejaVu Sans Mono', monospace">FOCUS: SYSTEMS + AI + SEC</text>
+  <text x="654" y="190" fill="#525F6C" font-size="10" font-family="Consolas, 'DejaVu Sans Mono', monospace">STATUS: ONLINE // READY</text>
+</svg>

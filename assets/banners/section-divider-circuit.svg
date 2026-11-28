@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="28" viewBox="0 0 880 28" role="img" aria-label="Circuit Divider">
+  <rect width="880" height="28" fill="none"/>
+  <polyline points="10,14 260,14 276,6 604,6 620,14 870,14" fill="none" stroke="#24323D" stroke-width="1.5"/>
+  <polyline points="180,22 288,22 300,14 580,14 592,22 700,22" fill="none" stroke="#144A66" stroke-width="1.2"/>
+  <circle cx="260" cy="14" r="3" fill="#38BDF8"/>
+  <circle cx="440" cy="6" r="3.5" fill="#39FF88"/>
+  <circle cx="620" cy="14" r="3" fill="#38BDF8"/>
+  <circle cx="10" cy="14" r="2.5" fill="#39FF88">
+    <animate attributeName="cx" values="10;870" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
