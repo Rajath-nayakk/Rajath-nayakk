@@ -58,12 +58,20 @@ def generate_analytics_dashboard() -> None:
     lang_counts = data.get("language_repo_counts", {})
     recent = data.get("recent_repos", [])[:5]
 
-    # Top metric tiles
+    peak_cnt = data["contributions"].get("peak_day", {}).get("count", 0)
+    pr_sub_parts = []
+    if stars > 0:
+        pr_sub_parts.append(f"Stars: {stars}")
+    if issues > 0:
+        pr_sub_parts.append(f"Issues: {issues}")
+    pr_sub = " · ".join(pr_sub_parts) if pr_sub_parts else f"{len(lang_counts)} Active Languages"
+
+    # Top metric tiles (avoid prominently displaying zero-value metrics)
     tiles = [
         ("PUBLIC REPOS", f"{total_repos}", f"{orig_repos} Original · {forks_cnt} Forked", HEX["cyan"]),
         ("12M CONTRIBUTIONS", f"{contribs:,}", f"{active_days} Active Days", HEX["emerald"]),
-        ("LONGEST STREAK", f"{longest_streak}d", "Last 12 Months Window", HEX["cyan"]),
-        ("PULL REQUESTS", f"{prs}", f"Issues: {issues} · Stars: {stars}", HEX["emerald"]),
+        ("LONGEST STREAK", f"{longest_streak}d", f"Peak: {peak_cnt:,} ops/day" if peak_cnt else "Last 12 Months Window", HEX["cyan"]),
+        ("PULL REQUESTS", f"{prs}", pr_sub, HEX["emerald"]),
     ]
     tiles_svg = []
     tw = 198
@@ -220,17 +228,16 @@ def generate_timeline_and_dividers() -> None:
     """Create engineering-timeline.svg and section-divider-circuit.svg."""
     W, H = 880, 230
     milestones = [
-        ("2024 Q3", "GITHUB INITIALIZATION", "Joined GitHub & SCEM CSE", "Foundations in C, C++, HTML & Git", HEX["cyan"]),
-        ("2025", "CORE CS & WEB", "Algorithms & Full-Stack", "Java, JavaScript, REST APIs & Portfolio v1", HEX["emerald"]),
-        ("2026 Q1-Q3", "PLATFORM ENGINEERING", "MERN, PHP PDO & Real-Time", "Blogspace, NovaTech Gear, TaskBuddy, Mechverse", HEX["cyan"]),
-        ("2026 Q4", "SYSTEMS, AI & SECURITY", "Production Architecture", "MiniRedis Java 21, CyberFusion, SolSafe, NOVA, Bhuvirakshan, Cognifyz", HEX["emerald"]),
+        ("2024 Q3", "GITHUB INITIALIZATION", "Joined GitHub & SCEM CSE", ("Foundations in C, C++,", "HTML & Git"), HEX["cyan"]),
+        ("2025", "CORE CS & WEB", "Algorithms & Full-Stack", ("Java, JavaScript, REST APIs", "& Portfolio v1"), HEX["emerald"]),
+        ("2026 Q1-Q3", "PLATFORM ENGINEERING", "MERN, PHP PDO & Real-Time", ("Blogspace, NovaTech Gear,", "TaskBuddy & Mechverse"), HEX["cyan"]),
+        ("2026 Q4", "SYSTEMS, AI & SECURITY", "Production Architecture", ("MiniRedis Java, CyberFusion,", "SolSafe, NOVA & Bhuvirakshan"), HEX["emerald"]),
     ]
 
     nodes_svg = []
-    xs = [110, 320, 540, 765]
-    for idx, (yr, tag, title, desc, col) in enumerate(milestones):
+    xs = [110, 320, 540, 760]
+    for idx, (yr, tag, title, desc_lines, col) in enumerate(milestones):
         x = xs[idx]
-        desc_lines = [desc[:30], desc[30:60].strip()] if len(desc) > 30 else [desc]
         nodes_svg.append(
             f'<circle cx="{x}" cy="112" r="8" fill="{HEX["bg"]}" stroke="{col}" stroke-width="2.5"/>'
             f'<circle cx="{x}" cy="112" r="3" fill="{col}"/>'
@@ -238,11 +245,8 @@ def generate_timeline_and_dividers() -> None:
             f'<text x="{x}" y="95" text-anchor="middle" fill="{HEX["text_muted"]}" font-size="9.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(tag)}</text>'
             f'<text x="{x}" y="142" text-anchor="middle" fill="{HEX["text_pri"]}" font-size="11" font-weight="bold" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(title)}</text>'
             f'<text x="{x}" y="160" text-anchor="middle" fill="{HEX["text_sec"]}" font-size="9.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(desc_lines[0])}</text>'
+            f'<text x="{x}" y="174" text-anchor="middle" fill="{HEX["text_sec"]}" font-size="9.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(desc_lines[1])}</text>'
         )
-        if len(desc_lines) > 1 and desc_lines[1]:
-            nodes_svg.append(
-                f'<text x="{x}" y="174" text-anchor="middle" fill="{HEX["text_sec"]}" font-size="9.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(desc_lines[1])}</text>'
-            )
 
     timeline_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Technical Career and Learning Timeline">
   <rect width="{W}" height="{H}" rx="10" fill="{HEX["bg"]}"/>

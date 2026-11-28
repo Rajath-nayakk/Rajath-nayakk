@@ -38,6 +38,8 @@ A passionate Computer science Engineering student || Sahyadri college of enginee
 
 <div align="center">
   <img src="assets/animations/terminal-boot.gif" alt="Animated ENGINEER.OS developer terminal boot and status sequence" width="100%" />
+  <br/>
+  <sub>Decorative simulated shell sequence illustrating core engineering profile metadata.</sub>
 </div>
 
 <div align="center">
@@ -54,6 +56,8 @@ A passionate Computer science Engineering student || Sahyadri college of enginee
 
 <div align="center">
   <img src="assets/stats/system-diagnostics.svg" alt="Simulated system diagnostics panel with RN silicon core" width="100%" />
+  <br/>
+  <sub>Simulated workstation diagnostics UI paired with live repository and contribution counts.</sub>
 </div>
 
 <div align="center">

@@ -122,9 +122,9 @@ def generate_project_cards() -> None:
             "code": "MOD-01",
             "domain": "AI CYBERSECURITY & FORENSICS",
             "title": "CyberFusion Platform",
-            "description": "AI-powered cybersecurity investigation & digital forensics platform for threat analysis and evidence integrity.",
+            "description": "AI cybersecurity & digital forensics platform for threat analysis and evidence integrity.",
             "tech": ["TypeScript", "Python", "FastAPI", "React", "Supabase"],
-            "concepts": "Digital Forensics · ML Threat Detection · Chain-of-Custody",
+            "concepts": "Digital Forensics · ML Threats · Integrity Audit",
             "features": [
                 "Evidence integrity verification & private storage vault",
                 "Lazy-loaded ML threat modules + automated PDF reports",
@@ -139,9 +139,9 @@ def generate_project_cards() -> None:
             "code": "MOD-02",
             "domain": "SYSTEMS & IN-MEMORY DATABASE",
             "title": "MiniRedis Java",
-            "description": "Production-grade in-memory database built from scratch in Java 21 implementing RESP2, TTL & AOF persistence.",
+            "description": "In-memory database built from scratch in Java 21 LTS with RESP2, TTL & AOF persistence.",
             "tech": ["Java 21", "RESP2", "TCP/NIO", "AOF", "JUnit"],
-            "concepts": "Concurrency · Binary Protocol Parsing · Crash Recovery",
+            "concepts": "Concurrency · Binary Parsing · Crash Recovery",
             "features": [
                 "Native Socket/NIO server with Strings, Lists, Sets & Hashes",
                 "Deterministic TTL cleaner, MULTI/EXEC & constant-time AUTH",
@@ -156,9 +156,9 @@ def generate_project_cards() -> None:
             "code": "MOD-03",
             "domain": "FULL-STACK & MOTION UI",
             "title": "Personal Developer Portfolio",
-            "description": "Cinematic full-stack portfolio featuring fluid hover mask identity reveals, Next.js 15 & Express REST API.",
+            "description": "Cinematic full-stack portfolio featuring fluid hover identity reveals, Next.js 15 & Express.",
             "tech": ["Next.js 15", "React 19", "TypeScript", "Express", "PostgreSQL"],
-            "concepts": "App Router · JWT httpOnly Auth · Zod & Helmet Security",
+            "concepts": "App Router · httpOnly JWT · Zod & Helmet Security",
             "features": [
                 "Velocity-reactive spotlight identity mask & Framer Motion",
                 "Rate-limited Express backend with Supabase PostgreSQL",
@@ -173,9 +173,9 @@ def generate_project_cards() -> None:
             "code": "MOD-04",
             "domain": "AI SECURITY & WEB3",
             "title": "SolSafe Wallet Assistant",
-            "description": "Autonomous pre-signing Solana wallet assistant using transaction simulation and plain-English AI explanations.",
+            "description": "Pre-signing Solana wallet assistant with transaction simulation and plain-English AI insights.",
             "tech": ["Next.js 15", "TypeScript", "Gemini 2.5", "Solana"],
-            "concepts": "Pre-Sign Simulation · Deterministic Checks · Risk Explainability",
+            "concepts": "Pre-Sign Simulation · Deterministic Risk Checks",
             "features": [
                 "Detects blind-signing drains & rent depletion pre-approval",
                 "Live Vercel deployment on Solana Devnet with Gemini AI",
@@ -190,9 +190,9 @@ def generate_project_cards() -> None:
             "code": "MOD-05",
             "domain": "PRIVACY & DESKTOP ARCHITECTURE",
             "title": "NOVA Privacy Browser",
-            "description": "Privacy-focused desktop browser engineered from scratch with Electron, React 19, and Ghostery ad/tracker blocking.",
+            "description": "Privacy-first desktop browser engineered with Electron, React 19 & Ghostery ad/tracker shield.",
             "tech": ["Electron", "TypeScript", "React 19", "Vite", "Ghostery"],
-            "concepts": "Strict TypeScript · Network Filtering · Local-First Privacy",
+            "concepts": "Strict TypeScript · Network Filtering · Local-First",
             "features": [
                 "In-memory EasyList/EasyPrivacy & cosmetic CSS filtering",
                 "Zero application telemetry with 56 passing automated tests",
@@ -207,9 +207,9 @@ def generate_project_cards() -> None:
             "code": "MOD-06",
             "domain": "GEOSPATIAL AI & COMPUTER VISION",
             "title": "Bhuvirakshan Guardian",
-            "description": "Autonomous geospatial AI fusing Sentinel-1/2 imagery, acoustic sensors, and YOLOv8 to protect forests & rivers.",
+            "description": "Geospatial AI fusing Sentinel-1/2 imagery, acoustic sensors & YOLOv8 to protect forests & rivers.",
             "tech": ["Python 3.11", "PyTorch", "YOLOv8", "FastAPI", "Docker"],
-            "concepts": "Siamese U-Net · Multi-Modal Fusion · Edge ONNX Inference",
+            "concepts": "Siamese U-Net · Multi-Modal Fusion · Edge ONNX",
             "features": [
                 "Detects illegal sand mining, tree felling & night intrusion",
                 "Explainable daily patrol risk rankings via FastAPI + Docker",
@@ -224,9 +224,9 @@ def generate_project_cards() -> None:
             "code": "MOD-07",
             "domain": "REAL-TIME DISTRIBUTED WEB",
             "title": "TaskBuddy Command Platform",
-            "description": "Real-time tactical task management platform with Socket.IO multi-client synchronization and PostgreSQL 16.",
+            "description": "Real-time tactical task platform with Socket.IO multi-client sync and PostgreSQL 16.",
             "tech": ["TypeScript", "React 18", "Node.js", "Socket.IO", "PostgreSQL"],
-            "concepts": "WebSockets · Role-Based Access Control · Cookie Isolation",
+            "concepts": "WebSockets · Role-Based Access · Cookie Isolation",
             "features": [
                 "Instant bi-directional state sync across connected clients",
                 "Parameterized PostgreSQL queries with admin/user clearance",
@@ -241,9 +241,9 @@ def generate_project_cards() -> None:
             "code": "MOD-08",
             "domain": "3D SIMULATION & DIAGNOSTICS",
             "title": "Mechverse Simulator",
-            "description": "Modular automotive engineering simulator modeling vehicle assembly, electrical networks & 4-stroke thermodynamics.",
+            "description": "Automotive engineering simulator modeling vehicle assembly, electrical nets & thermodynamics.",
             "tech": ["JavaScript", "C++", "Unreal", "HTML5/CSS"],
-            "concepts": "Physics Simulation · Circuit Modeling · Component Diagnostics",
+            "concepts": "Physics Simulation · Circuit Modeling · Diagnostics",
             "features": [
                 "Component-level assembly, fastener clamping & fault tracing",
                 "Interactive electrical network & thermodynamics diagnostics",
@@ -274,8 +274,8 @@ def generate_project_radar() -> None:
         ("Core SWE / Python", 3, "Cognifyz Internship (95 tests), Bhuvirakshan, Orchestrate"),
     ]
     max_val = 8.0
-    cx, cy = 220, 180
-    R = 108
+    cx, cy = 236, 184
+    R = 88
     n = len(axes)
 
     # Grid rings
@@ -300,15 +300,15 @@ def generate_project_radar() -> None:
         ey = cy + R * math.sin(ang)
         spokes_svg.append(f'<line x1="{cx}" y1="{cy}" x2="{ex:.1f}" y2="{ey:.1f}" stroke="{HEX["border"]}" stroke-width="1"/>')
 
-        lx = cx + (R + 24) * math.cos(ang)
-        ly = cy + (R + 20) * math.sin(ang)
+        lx = cx + (R + 18) * math.cos(ang)
+        ly = cy + (R + 18) * math.sin(ang)
         anchor = "middle"
         if math.cos(ang) > 0.25:
             anchor = "start"
         elif math.cos(ang) < -0.25:
             anchor = "end"
         spokes_svg.append(
-            f'<text x="{lx:.1f}" y="{ly + 4:.1f}" text-anchor="{anchor}" fill="{HEX["text_pri"]}" font-size="10.5" font-weight="bold" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(label)} ({val})</text>'
+            f'<text x="{lx:.1f}" y="{ly + 4:.1f}" text-anchor="{anchor}" fill="{HEX["text_pri"]}" font-size="10" font-weight="bold" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(label)} ({val})</text>'
         )
 
         vr = R * (val / max_val)
