@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="148" viewBox="0 0 880 148" role="img" aria-label="Animated Git Branching Topology">
+  <rect width="880" height="148" rx="10" fill="#070B10"/>
+  <rect x="4" y="4" width="872" height="140" rx="9" fill="#0D141C" stroke="#24323D" stroke-width="1.5"/>
+  <text x="24" y="28" fill="#38BDF8" font-size="11.5" font-weight="bold" font-family="Consolas, 'DejaVu Sans Mono', monospace">GIT_BRANCH_GRAPH // REPOSITORY EVOLUTION</text>
+  <text x="856" y="28" text-anchor="end" fill="#39FF88" font-size="10" font-family="Consolas, 'DejaVu Sans Mono', monospace">HEAD -&gt; main</text>
+  <line x1="20" y1="38" x2="860" y2="38" stroke="#24323D" stroke-width="1"/>
+
+  <!-- Main branch rail -->
+  <line x1="54" y1="74" x2="826" y2="74" stroke="#39FF88" stroke-width="2.5"/>
+  <!-- Feature branches -->
+  <path d="M 160 74 C 190 74, 195 52, 230 52 L 420 52 C 455 52, 460 74, 490 74" fill="none" stroke="#38BDF8" stroke-width="2"/>
+  <path d="M 300 74 C 330 74, 335 104, 370 104 L 620 104 C 655 104, 660 74, 690 74" fill="none" stroke="#38BDF8" stroke-width="2"/>
+
+  <!-- Animated commit pulse traveling main branch -->
+  <circle cx="54" cy="74" r="3.5" fill="#E6EDF3" stroke="#39FF88" stroke-width="1.5">
+    <animate attributeName="cx" values="54;826" dur="4.0s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="230" cy="52" r="3" fill="#E6EDF3" stroke="#38BDF8" stroke-width="1.5">
+    <animate attributeName="cx" values="230;420" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Commit nodes -->
+  <circle cx="80" cy="74" r="5" fill="#39FF88" stroke="#070B10" stroke-width="1.5"/>
+  <text x="80" y="94" text-anchor="middle" fill="#525F6C" font-size="9" font-family="Consolas, 'DejaVu Sans Mono', monospace">init</text>
+
+  <circle cx="160" cy="74" r="5" fill="#39FF88" stroke="#070B10" stroke-width="1.5"/>
+  <circle cx="265" cy="52" r="4.5" fill="#38BDF8" stroke="#070B10" stroke-width="1.5"/>
+  <text x="325" y="46" text-anchor="middle" fill="#38BDF8" font-size="9" font-family="Consolas, 'DejaVu Sans Mono', monospace">feat/cyberfusion + miniredis</text>
+  <circle cx="385" cy="52" r="4.5" fill="#38BDF8" stroke="#070B10" stroke-width="1.5"/>
+
+  <circle cx="490" cy="74" r="5.5" fill="#39FF88" stroke="#070B10" stroke-width="1.5"/>
+  <text x="490" y="92" text-anchor="middle" fill="#8B949E" font-size="9" font-family="Consolas, 'DejaVu Sans Mono', monospace">merge: systems</text>
+
+  <circle cx="430" cy="104" r="4.5" fill="#38BDF8" stroke="#070B10" stroke-width="1.5"/>
+  <circle cx="555" cy="104" r="4.5" fill="#38BDF8" stroke="#070B10" stroke-width="1.5"/>
+  <text x="492" y="124" text-anchor="middle" fill="#38BDF8" font-size="9" font-family="Consolas, 'DejaVu Sans Mono', monospace">feat/engineer-os-3d-fabrication</text>
+
+  <circle cx="690" cy="74" r="5.5" fill="#39FF88" stroke="#070B10" stroke-width="1.5"/>
+  <circle cx="804" cy="74" r="6" fill="#39FF88" stroke="#E6EDF3" stroke-width="1.5"/>
+  <text x="804" y="94" text-anchor="middle" fill="#39FF88" font-size="9.5" font-weight="bold" font-family="Consolas, 'DejaVu Sans Mono', monospace">main (live)</text>
+</svg>

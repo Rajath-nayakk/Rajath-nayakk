@@ -35,8 +35,9 @@ def _wrap_lines(text: str, max_chars: int = 50, max_lines: int = 2) -> list[str]
 
 
 def build_project_card_svg(spec: dict, repo_meta: dict | None) -> str:
-    W, H = 430, 260
+    W, H = 430, 294
     accent = HEX["emerald"] if spec["accent"] == "emerald" else HEX["cyan"]
+    sec_acc = HEX["cyan"] if spec["accent"] == "emerald" else HEX["emerald"]
     lang = (repo_meta or {}).get("language") or spec["primary_lang"]
     pushed = (repo_meta or {}).get("pushed_at") or spec.get("pushed_fallback", "2026-11")
     stars = (repo_meta or {}).get("stars", 0)
@@ -49,11 +50,10 @@ def build_project_card_svg(spec: dict, repo_meta: dict | None) -> str:
 
     desc_lines = _wrap_lines(spec["description"], max_chars=52, max_lines=2)
     desc_svg = "".join(
-        f'<text x="20" y="{74 + idx * 16}" fill="{HEX["text_sec"]}" font-size="11.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(ln)}</text>'
+        f'<text x="20" y="{72 + idx * 16}" fill="{HEX["text_sec"]}" font-size="11.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(ln)}</text>'
         for idx, ln in enumerate(desc_lines)
     )
 
-    # Tech pills (wrap cleanly in one row up to 4-5)
     pills_svg = []
     px = 20
     for tech in spec["tech"][:5]:
@@ -61,52 +61,77 @@ def build_project_card_svg(spec: dict, repo_meta: dict | None) -> str:
         if px + pw > W - 20:
             break
         pills_svg.append(
-            f'<rect x="{px}" y="108" width="{pw}" height="20" rx="4" fill="{HEX["bg_elev"]}" stroke="{HEX["border"]}" stroke-width="1"/>'
-            f'<text x="{px + pw / 2:.1f}" y="122" text-anchor="middle" fill="{HEX["cyan"]}" font-size="10" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(tech)}</text>'
+            f'<rect x="{px}" y="104" width="{pw}" height="20" rx="4" fill="{HEX["bg_elev"]}" stroke="{HEX["border"]}" stroke-width="1"/>'
+            f'<text x="{px + pw / 2:.1f}" y="118" text-anchor="middle" fill="{HEX["cyan"]}" font-size="10" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(tech)}</text>'
         )
         px += pw + 6
 
     feat1, feat2 = spec["features"][0], spec["features"][1]
 
+    # Miniature software architecture pipeline (3 nodes + animated circuit traces)
+    n1, n2, n3 = spec["arch"]
+    arch_svg = f'''
+  <rect x="20" y="206" width="{W - 40}" height="42" rx="6" fill="{HEX["bg"]}" stroke="{HEX["border"]}" stroke-width="1"/>
+  <text x="28" y="218" fill="{HEX["text_muted"]}" font-size="8.5" font-weight="bold" font-family="Consolas, \'DejaVu Sans Mono\', monospace">ARCH_TOPOLOGY</text>
+  <line x1="126" y1="232" x2="162" y2="232" stroke="{HEX["border"]}" stroke-width="1.5"/>
+  <line x1="268" y1="232" x2="304" y2="232" stroke="{HEX["border"]}" stroke-width="1.5"/>
+  <circle cx="126" cy="232" r="2.2" fill="{accent}">
+    <animate attributeName="cx" values="126;162" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="268" cy="232" r="2.2" fill="{sec_acc}">
+    <animate attributeName="cx" values="268;304" dur="1.8s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+  <rect x="28" y="222" width="98" height="20" rx="4" fill="{HEX["bg_elev"]}" stroke="{accent}" stroke-width="1"/>
+  <text x="77" y="235.5" text-anchor="middle" fill="{HEX["text_pri"]}" font-size="9" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(n1)}</text>
+  <rect x="162" y="222" width="106" height="20" rx="4" fill="{HEX["bg_elev"]}" stroke="{sec_acc}" stroke-width="1"/>
+  <text x="215" y="235.5" text-anchor="middle" fill="{HEX["text_pri"]}" font-size="9" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(n2)}</text>
+  <rect x="304" y="222" width="98" height="20" rx="4" fill="{HEX["bg_elev"]}" stroke="{accent}" stroke-width="1"/>
+  <text x="353" y="235.5" text-anchor="middle" fill="{HEX["text_pri"]}" font-size="9" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(n3)}</text>
+'''
+
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{_esc(spec['title'])} Project Card">
   <rect width="{W}" height="{H}" rx="10" fill="{HEX["bg"]}"/>
-  <rect x="2" y="2" width="{W - 4}" height="{H - 4}" rx="9" fill="{HEX["bg_sec"]}" stroke="{HEX["border"]}" stroke-width="1.5"/>
+  <!-- Subtle 3D extruded bevel shadow -->
+  <rect x="6" y="6" width="{W - 8}" height="{H - 8}" rx="9" fill="#04070B" stroke="#16212C" stroke-width="1"/>
+  <rect x="2" y="2" width="{W - 8}" height="{H - 8}" rx="9" fill="{HEX["bg_sec"]}" stroke="{HEX["border"]}" stroke-width="1.5"/>
   <!-- Corner HUD brackets -->
   <path d="M 2 18 L 2 2 L 18 2" fill="none" stroke="{accent}" stroke-width="2"/>
-  <path d="M {W - 18} 2 L {W - 2} 2 L {W - 2} 18" fill="none" stroke="{accent}" stroke-width="2"/>
-  <path d="M 2 {H - 18} L 2 {H - 2} L 18 {H - 2}" fill="none" stroke="{accent}" stroke-width="2"/>
-  <path d="M {W - 18} {H - 2} L {W - 2} {H - 2} L {W - 2} {H - 18}" fill="none" stroke="{accent}" stroke-width="2"/>
+  <path d="M {W - 22} 2 L {W - 6} 2 L {W - 6} 18" fill="none" stroke="{accent}" stroke-width="2"/>
+  <path d="M 2 {H - 22} L 2 {H - 6} L 18 {H - 6}" fill="none" stroke="{accent}" stroke-width="2"/>
+  <path d="M {W - 22} {H - 6} L {W - 6} {H - 6} L {W - 6} {H - 22}" fill="none" stroke="{accent}" stroke-width="2"/>
 
   <!-- Header -->
   <rect x="16" y="14" width="60" height="18" rx="4" fill="{HEX["bg_elev"]}" stroke="{accent}" stroke-width="1"/>
   <text x="46" y="26.5" text-anchor="middle" fill="{accent}" font-size="10" font-weight="bold" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(spec["code"])}</text>
   <text x="86" y="26.5" fill="{HEX["text_muted"]}" font-size="10" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(spec["domain"])}</text>
-  <circle cx="{W - 22}" cy="23" r="4" fill="{accent}">
+  <circle cx="{W - 24}" cy="23" r="4" fill="{accent}">
     <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/>
   </circle>
 
   <!-- Title & Description -->
-  <text x="20" y="53" fill="{HEX["text_pri"]}" font-size="16" font-weight="bold" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(spec["title"])}</text>
+  <text x="20" y="52" fill="{HEX["text_pri"]}" font-size="16" font-weight="bold" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(spec["title"])}</text>
   {desc_svg}
 
   <!-- Tech Stack Pills -->
   {"".join(pills_svg)}
 
   <!-- Engineering Concepts -->
-  <text x="20" y="148" fill="{HEX["text_muted"]}" font-size="10" font-weight="bold" font-family="Consolas, \'DejaVu Sans Mono\', monospace">CONCEPTS:</text>
-  <text x="82" y="148" fill="{HEX["text_pri"]}" font-size="10.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(spec["concepts"])}</text>
+  <text x="20" y="144" fill="{HEX["text_muted"]}" font-size="10" font-weight="bold" font-family="Consolas, \'DejaVu Sans Mono\', monospace">CONCEPTS:</text>
+  <text x="82" y="144" fill="{HEX["text_pri"]}" font-size="10.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(spec["concepts"])}</text>
 
   <!-- Technical Features -->
-  <line x1="20" y1="160" x2="{W - 20}" y2="160" stroke="{HEX["border"]}" stroke-width="1"/>
-  <text x="20" y="180" fill="{HEX["emerald"]}" font-size="10.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">&gt;</text>
-  <text x="34" y="180" fill="{HEX["text_sec"]}" font-size="10.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(feat1)}</text>
-  <text x="20" y="199" fill="{HEX["emerald"]}" font-size="10.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">&gt;</text>
-  <text x="34" y="199" fill="{HEX["text_sec"]}" font-size="10.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(feat2)}</text>
+  <line x1="20" y1="154" x2="{W - 22}" y2="154" stroke="{HEX["border"]}" stroke-width="1"/>
+  <text x="20" y="173" fill="{HEX["emerald"]}" font-size="10.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">&gt;</text>
+  <text x="34" y="173" fill="{HEX["text_sec"]}" font-size="10.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(feat1)}</text>
+  <text x="20" y="191" fill="{HEX["emerald"]}" font-size="10.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">&gt;</text>
+  <text x="34" y="191" fill="{HEX["text_sec"]}" font-size="10.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(feat2)}</text>
+
+  <!-- Miniature Architecture Schematic -->
+  {arch_svg}
 
   <!-- Footer -->
-  <line x1="20" y1="220" x2="{W - 20}" y2="220" stroke="{HEX["border"]}" stroke-width="1"/>
-  <text x="20" y="240" fill="{HEX["text_muted"]}" font-size="10.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(stat_str)}</text>
-  <text x="{W - 20}" y="240" text-anchor="end" fill="{accent}" font-size="10.5" font-weight="bold" font-family="Consolas, \'DejaVu Sans Mono\', monospace">OPEN REPO -&gt;</text>
+  <text x="20" y="272" fill="{HEX["text_muted"]}" font-size="10.5" font-family="Consolas, \'DejaVu Sans Mono\', monospace">{_esc(stat_str)}</text>
+  <text x="{W - 22}" y="272" text-anchor="end" fill="{accent}" font-size="10.5" font-weight="bold" font-family="Consolas, \'DejaVu Sans Mono\', monospace">OPEN REPO -&gt;</text>
 </svg>
 '''
 
@@ -129,6 +154,7 @@ def generate_project_cards() -> None:
                 "Evidence integrity verification & private storage vault",
                 "Lazy-loaded ML threat modules + automated PDF reports",
             ],
+            "arch": ("React + TS", "FastAPI + ML", "Supabase Vault"),
             "primary_lang": "TypeScript / Python",
             "pushed_fallback": "2026-11-04",
             "accent": "emerald",
@@ -146,6 +172,7 @@ def generate_project_cards() -> None:
                 "Native Socket/NIO server with Strings, Lists, Sets & Hashes",
                 "Deterministic TTL cleaner, MULTI/EXEC & constant-time AUTH",
             ],
+            "arch": ("TCP / RESP2", "ConcurrentMap", "AOF + TTL"),
             "primary_lang": "Java",
             "pushed_fallback": "2026-10-25",
             "accent": "cyan",
@@ -163,6 +190,7 @@ def generate_project_cards() -> None:
                 "Velocity-reactive spotlight identity mask & Framer Motion",
                 "Rate-limited Express backend with Supabase PostgreSQL",
             ],
+            "arch": ("Next.js 15", "Express + Zod", "PostgreSQL"),
             "primary_lang": "TypeScript",
             "pushed_fallback": "2026-10-13",
             "accent": "emerald",
@@ -180,6 +208,7 @@ def generate_project_cards() -> None:
                 "Detects blind-signing drains & rent depletion pre-approval",
                 "Live Vercel deployment on Solana Devnet with Gemini AI",
             ],
+            "arch": ("Wallet Tx", "Sim + Checks", "Gemini 2.5"),
             "primary_lang": "TypeScript",
             "pushed_fallback": "2026-11-07",
             "accent": "cyan",
@@ -197,6 +226,7 @@ def generate_project_cards() -> None:
                 "In-memory EasyList/EasyPrivacy & cosmetic CSS filtering",
                 "Zero application telemetry with 56 passing automated tests",
             ],
+            "arch": ("Electron IPC", "Ghostery Shield", "React 19 UI"),
             "primary_lang": "TypeScript",
             "pushed_fallback": "2026-10-25",
             "accent": "emerald",
@@ -214,6 +244,7 @@ def generate_project_cards() -> None:
                 "Detects illegal sand mining, tree felling & night intrusion",
                 "Explainable daily patrol risk rankings via FastAPI + Docker",
             ],
+            "arch": ("Sentinel + Edge", "U-Net + YOLO", "FastAPI Risk"),
             "primary_lang": "Python",
             "pushed_fallback": "2026-10-26",
             "accent": "cyan",
@@ -231,6 +262,7 @@ def generate_project_cards() -> None:
                 "Instant bi-directional state sync across connected clients",
                 "Parameterized PostgreSQL queries with admin/user clearance",
             ],
+            "arch": ("React HUD", "Socket.IO Bus", "PostgreSQL 16"),
             "primary_lang": "TypeScript",
             "pushed_fallback": "2026-10-31",
             "accent": "emerald",
@@ -248,6 +280,7 @@ def generate_project_cards() -> None:
                 "Component-level assembly, fastener clamping & fault tracing",
                 "Interactive electrical network & thermodynamics diagnostics",
             ],
+            "arch": ("3D Assembly", "C++ Physics", "Fault Engine"),
             "primary_lang": "JavaScript / C++",
             "pushed_fallback": "2026-10-26",
             "accent": "cyan",

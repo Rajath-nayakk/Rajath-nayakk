@@ -224,8 +224,10 @@ def generate_hex_decoder() -> None:
         d.rounded_rectangle([12, 10, W - 12, H - 10], radius=8, fill=BG_SEC, outline=BORDER, width=1)
         draw_corner_brackets(d, (12, 10, W - 12, H - 10), length=10, color=CYAN, width=1)
 
-        # Header telemetry
+        # Header telemetry + subtle binary data stream
         d.text((28, 20), "HEX_STREAM // UTF-8 IDENTITY DECODER", font=f_hdr, fill=CYAN)
+        bin_bits = "".join(str((idx + i) % 2) for idx in range(16))
+        d.text((400, 20), f"BIN: {bin_bits[:8]} {bin_bits[8:]}", font=f_ascii, fill=TEXT_MUTED)
         wave = ascii_waves[i % len(ascii_waves)]
         d.text((W - 180, 20), f"SIG {wave}", font=f_ascii, fill=EMERALD)
 

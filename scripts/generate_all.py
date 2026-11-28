@@ -36,7 +36,6 @@ def main() -> int:
     generate_project_radar()
 
     if not dynamic_only:
-        generate_identity_reconstruction()
         generate_digital_identity_card()
         generate_terminal_boot()
         generate_hex_decoder()

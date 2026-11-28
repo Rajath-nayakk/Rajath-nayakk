@@ -6,6 +6,7 @@ real GitHub profile photograph.
 
 from __future__ import annotations
 
+from collections import deque
 import math
 from pathlib import Path
 
@@ -388,21 +389,76 @@ def generate_identity_reconstruction() -> None:
     )
 
 
+PRO_PORTRAIT_PATH = IDENTITY_DIR / "professional-portrait.jpg"
+
+
+def load_masked_pro_portrait(size: int = 196) -> Image.Image:
+    """Load Rajath's professional portrait segmented onto dark #070B10 graphite with subtle rim depth."""
+    if not PRO_PORTRAIT_PATH.exists():
+        return ensure_avatar().resize((size, size), Image.Resampling.LANCZOS)
+
+    im = Image.open(PRO_PORTRAIT_PATH).convert("RGB")
+    w, h = im.size
+    arr = np.asarray(im, dtype=np.float32) / 255.0
+    is_white = (arr[:, :, 0] > 0.980) & (arr[:, :, 1] > 0.980) & (arr[:, :, 2] > 0.980)
+    bg = np.zeros((h, w), dtype=bool)
+    q = deque()
+    for x in range(w):
+        if is_white[0, x]:
+            bg[0, x] = True
+            q.append((0, x))
+    for y in range(h):
+        if is_white[y, 0] and not bg[y, 0]:
+            bg[y, 0] = True
+            q.append((y, 0))
+        if is_white[y, w - 1] and not bg[y, w - 1]:
+            bg[y, w - 1] = True
+            q.append((y, w - 1))
+    while q:
+        cy, cx = q.popleft()
+        for dy, dx in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+            ny, nx = cy + dy, cx + dx
+            if 0 <= ny < h and 0 <= nx < w and not bg[ny, nx] and is_white[ny, nx]:
+                bg[ny, nx] = True
+                q.append((ny, nx))
+
+    fg_u8 = (~bg).astype(np.uint8) * 255
+    alpha = (
+        Image.fromarray(fg_u8, mode="L")
+        .filter(ImageFilter.MinFilter(5))
+        .filter(ImageFilter.MaxFilter(3))
+        .filter(ImageFilter.GaussianBlur(radius=0.8))
+    )
+    rgba = Image.merge("RGBA", (*im.split(), alpha))
+
+    # Fit cleanly inside square bay over dark graphite studio backdrop
+    backdrop = Image.new("RGBA", (size, size), (*BG, 255))
+    bd_draw = ImageDraw.Draw(backdrop)
+    # Subtle radial studio backlight behind shoulders/head
+    for r in range(95, 10, -8):
+        col = lerp_color(BG, (18, 34, 48), (95 - r) / 95.0 * 0.7)
+        bd_draw.ellipse([size // 2 - r, size // 2 - r - 10, size // 2 + r, size // 2 + r - 10], fill=(*col, 255))
+
+    p_h = size - 6
+    p_w = int(round(p_h * (w / float(h))))
+    scaled = rgba.resize((p_w, p_h), Image.Resampling.LANCZOS)
+    backdrop.paste(scaled, ((size - p_w) // 2, size - p_h), scaled)
+    return backdrop.convert("RGB")
+
+
 def generate_digital_identity_card() -> None:
-    """Create the animated Digital Engineering Identity Card GIF and static PNG."""
-    W, H = 880, 320
-    avatar_raw = ensure_avatar()
+    """Create the upgraded 3D-depth animated Digital Engineering Identity Card GIF and static PNG."""
+    W, H = 880, 336
     PHOTO_SZ = 196
-    photo = avatar_raw.resize((PHOTO_SZ, PHOTO_SZ), Image.Resampling.LANCZOS)
+    photo = load_masked_pro_portrait(PHOTO_SZ)
 
     f_hdr = load_mono_font(12, bold=True)
-    f_name = load_mono_font(26, bold=True)
+    f_name = load_mono_font(27, bold=True)
     f_lbl = load_mono_font(11, bold=True)
     f_val = load_mono_font(13, bold=False)
     f_val_b = load_mono_font(13, bold=True)
     f_micro = load_mono_font(10, bold=False)
 
-    # Deterministic decorative barcode widths
     barcode_pattern = [3, 1, 2, 1, 4, 2, 1, 3, 1, 2, 2, 1, 3, 2, 1, 1, 4, 1, 2, 3, 1, 2, 1, 2, 3, 1, 2, 2]
 
     n_frames = 44
@@ -415,60 +471,74 @@ def generate_digital_identity_card() -> None:
         draw = ImageDraw.Draw(img)
         draw_tech_grid(draw, W, H, step=24, color=GRID_LINE, alpha_scale=0.65)
 
-        # Main card panel
-        card = [18, 16, W - 18, H - 16]
+        # Subtle 3D extruded bevel shadow behind main interface card
+        draw.rounded_rectangle([24, 22, W - 12, H - 10], radius=10, fill=(4, 7, 11), outline=(22, 33, 44), width=1)
+        draw.rounded_rectangle([21, 19, W - 15, H - 13], radius=10, fill=(10, 16, 23), outline=BORDER, width=1)
+
+        # Main foreground interface card
+        card = [16, 14, W - 20, H - 18]
         draw.rounded_rectangle(card, radius=10, fill=BG_SEC, outline=BORDER, width=2)
-        draw_corner_brackets(draw, (18, 16, W - 18, H - 16), length=16, color=CYAN, width=2)
+
+        # Subtle moving highlight sheen sweeping across top edge & card border
+        sheen_x = 30 + int(((t * 1.0) % 1.0) * (W - 80))
+        draw.line([(max(26, sheen_x - 45), 14), (min(W - 30, sheen_x + 45), 14)], fill=CYAN, width=2)
+        draw.line([(max(26, sheen_x - 20), 14), (min(W - 30, sheen_x + 20), 14)], fill=EMERALD, width=2)
+
+        draw_corner_brackets(draw, (16, 14, W - 20, H - 18), length=16, color=CYAN, width=2)
 
         # Top header bar inside card
-        draw.line([(18, 52), (W - 18, 52)], fill=BORDER, width=1)
+        draw.line([(16, 50), (W - 20, 50)], fill=BORDER, width=1)
         pulse = 0.5 + 0.5 * math.sin(t * 2 * math.pi)
-        draw.ellipse([34, 30, 42, 38], fill=lerp_color(EMERALD_DIM, EMERALD, 0.5 + 0.5 * pulse))
-        draw.text((52, 28), "ENGINEER.OS // DIGITAL ENGINEERING IDENTITY INTERFACE", font=f_hdr, fill=TEXT_PRI)
-        draw.text((W - 238, 28), "NODE_ID: RN-2026-SCEM-176", font=f_hdr, fill=CYAN)
+        draw.ellipse([34, 28, 42, 36], fill=lerp_color(EMERALD_DIM, EMERALD, 0.5 + 0.5 * pulse))
+        draw.text((52, 26), "ENGINEER.OS // DIGITAL ENGINEERING INTERFACE", font=f_hdr, fill=TEXT_PRI)
+        draw.text((W - 262, 26), "NODE_ID: RN-2026-SCEM-176", font=f_hdr, fill=CYAN)
 
-        # Left photo bay
+        # Left 3D recessed photo bay with professional portrait
         px, py = 40, 74
-        draw.rectangle([px - 4, py - 4, px + PHOTO_SZ + 4, py + PHOTO_SZ + 4], fill=BG, outline=BORDER, width=1)
+        draw.rectangle([px - 2, py - 2, px + PHOTO_SZ + 6, py + PHOTO_SZ + 6], fill=(5, 9, 14), outline=BORDER, width=1)
+        draw.rectangle([px - 5, py - 5, px + PHOTO_SZ + 3, py + PHOTO_SZ + 3], fill=BG, outline=BORDER, width=1)
         img.paste(photo, (px, py))
-        draw_corner_brackets(draw, (px - 5, py - 5, px + PHOTO_SZ + 5, py + PHOTO_SZ + 5), length=12, color=EMERALD, width=2)
+        draw_corner_brackets(draw, (px - 6, py - 6, px + PHOTO_SZ + 4, py + PHOTO_SZ + 4), length=12, color=EMERALD, width=2)
 
-        # Subtle scanning line over photo
+        # Dual-axis subtle scanning effect over portrait bay
         scan_y = py + int(((t * 1.0) % 1.0) * (PHOTO_SZ - 2))
         draw.line([(px, scan_y), (px + PHOTO_SZ - 1, scan_y)], fill=CYAN, width=2)
-        draw.text((px, py + PHOTO_SZ + 12), "OPTICAL_HASH: VERIFIED", font=f_micro, fill=EMERALD)
+        if scan_y - 2 >= py:
+            draw.line([(px, scan_y - 2), (px + PHOTO_SZ - 1, scan_y - 2)], fill=EMERALD_DIM, width=1)
+        draw.text((px, py + PHOTO_SZ + 14), "OPTICAL_LOCK: STUDIO_PRO", font=f_micro, fill=EMERALD)
 
         # Right metadata pane
         rx = 268
-        draw.text((rx, 70), "RAJATH NAYAK", font=f_name, fill=TEXT_PRI)
-        draw.text((rx + 2, 102), "@Rajath-nayakk  ·  Computer Science Engineering", font=f_val_b, fill=CYAN)
+        draw.rectangle([rx, 70, rx + 5, 98], fill=EMERALD)
+        draw.text((rx + 14, 70), "RAJATH NAYAK", font=f_name, fill=TEXT_PRI)
+        draw.text((rx + 14, 104), "@Rajath-nayakk  ·  Computer Science Engineering", font=f_val_b, fill=CYAN)
 
         rows = [
             ("INSTITUTION", "Sahyadri College of Engineering & Management, Mangaluru"),
             ("DOMAINS", "Systems Engineering · AI & ML · Cybersecurity · Full-Stack"),
             ("STACK CORE", "Python · TypeScript · Java 21 · C/C++ · React/Next.js · FastAPI"),
-            ("STATUS", "ONLINE  //  ACTIVE DEVELOPER & SYSTEMS BUILDER"),
+            ("NODE STATUS", "ONLINE  //  ACTIVE DEVELOPER & SYSTEMS BUILDER"),
         ]
         for idx_r, (lbl, val) in enumerate(rows):
-            ry = 136 + idx_r * 28
+            ry = 138 + idx_r * 28
             draw.text((rx, ry), f"{lbl:<12}", font=f_lbl, fill=TEXT_MUTED)
-            col_v = EMERALD if lbl == "STATUS" else TEXT_PRI
+            col_v = EMERALD if lbl == "NODE STATUS" else TEXT_PRI
             draw.text((rx + 96, ry - 1), val, font=f_val, fill=col_v)
 
-        # Decorative technical barcode + scanning sweep at bottom-right
-        bx, by = rx, 254
-        draw.line([(rx, 244), (W - 40, 244)], fill=BORDER, width=1)
+        # Decorative technical barcode + moving highlight sweep at bottom-right
+        bx, by = rx, 260
+        draw.line([(rx, 248), (W - 42, 248)], fill=BORDER, width=1)
         cur_x = bx
         scan_bar_x = bx + int(t * 360)
         for bi, bw in enumerate(barcode_pattern):
             gap = 2 if bi % 2 == 0 else 3
             dist = abs(cur_x - scan_bar_x)
-            bar_col = EMERALD if dist < 18 else (CYAN if dist < 38 else TEXT_SEC)
+            bar_col = EMERALD if dist < 18 else (CYAN if dist < 40 else TEXT_SEC)
             draw.rectangle([cur_x, by, cur_x + bw, by + 26], fill=bar_col)
             cur_x += bw + gap
 
-        draw.text((cur_x + 16, by + 2), "0x52 41 4A 41 54 48 // ENG-NODE", font=f_micro, fill=TEXT_SEC)
-        draw.text((cur_x + 16, by + 16), "TELEMETRY INTERFACE ONLY", font=f_micro, fill=TEXT_MUTED)
+        draw.text((cur_x + 16, by + 2), "0x52 41 4A 41 54 48 // [RN] NODE", font=f_micro, fill=TEXT_SEC)
+        draw.text((cur_x + 16, by + 16), "SIMULATED WORKSTATION INTERFACE", font=f_micro, fill=TEXT_MUTED)
 
         if i == 10:
             static_card = img.copy()
@@ -486,6 +556,7 @@ def generate_digital_identity_card() -> None:
         colors=256,
         dither=Image.Dither.NONE,
         global_palette=True,
+        delta_tolerance=4,
     )
 
 

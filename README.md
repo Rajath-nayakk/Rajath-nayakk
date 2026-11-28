@@ -12,11 +12,15 @@
 
 <br/>
 
-💫 Hi 👋, I'm Rajath Nayak
-A passionate Computer science Engineering student || Sahyadri college of engineering and management manglore.
-🌱 I’m currently learning: new skills and buiding projects
-😄 Pronouns: Rajath
-⚡ Fun fact: I Love Tech and Tech Love Me
+<div align="center">
+  <img src="assets/banners/about-terminal-header.svg" alt="ENGINEER.OS Developer Profile Terminal Header" width="100%" />
+</div>
+
+> 💫 Hi 👋, I'm Rajath Nayak
+> A passionate Computer science Engineering student || Sahyadri college of engineering and management manglore.
+> 🌱 I’m currently learning: new skills and buiding projects
+> 😄 Pronouns: Rajath
+> ⚡ Fun fact: I Love Tech and Tech Love Me
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/rajath0074) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rajath_nayak__) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Rajath Nayak) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rajathnayak2006@gmail.com) 
@@ -159,10 +163,30 @@ A passionate Computer science Engineering student || Sahyadri college of enginee
   <img src="assets/banners/engineering-timeline.svg" alt="Engineering career and learning timeline" width="100%" />
 </div>
 
+<br/>
+
+<div align="center">
+  <img src="assets/banners/git-branching.svg" alt="Animated Git branching and repository evolution graph" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/banners/stats-telemetry-header.svg" alt="External GitHub Telemetry Modules Header" width="100%" />
+</div>
+
 # 📊 GitHub Stats:
+<table align="center">
+  <tr>
+    <td align="center">
+
 ![](https://github-readme-stats.shion.dev/api?username=Rajath-nayakk&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Rajath-nayakk&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rajath-nayakk&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+
+  </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="assets/banners/section-divider-circuit.svg" alt="Circuit section divider" width="100%" />

@@ -136,13 +136,14 @@ def generate_engineering_circuit() -> None:
     bd.text((28, 22), "ENGINEER.OS // SYSTEMS & DOMAIN ECOSYSTEM BUS", font=f_hdr, fill=CYAN)
     bd.text((W - 210, 22), "11 CORE DOMAINS LINKED", font=f_sub, fill=TEXT_SEC)
 
-    # Draw static PCB traces and vias
+    # Draw static PCB traces, shadow vias, and 3D-beveled domain cards
     for pts, col, _, lbox, name in routes:
         trace_col = CYAN_DIM if col == CYAN else EMERALD_DIM
         bd.line(pts, fill=trace_col, width=2)
         for p in pts[1:-1]:
             bd.ellipse([p[0] - 3, p[1] - 3, p[0] + 3, p[1] + 3], fill=BG_SEC, outline=trace_col, width=1)
-        # Domain node card
+        # Subtle 3D drop bevel behind domain card
+        bd.rounded_rectangle([lbox[0] + 3, lbox[1] + 3, lbox[2] + 3, lbox[3] + 3], radius=6, fill=(4, 7, 11), outline=(22, 33, 44), width=1)
         bd.rounded_rectangle(lbox, radius=6, fill=BG_SEC, outline=BORDER, width=1)
         # Pin solder pad
         if lbox == top_box:
@@ -152,27 +153,26 @@ def generate_engineering_circuit() -> None:
         else:
             bd.ellipse([lbox[0] - 3, (lbox[1] + lbox[3]) // 2 - 3, lbox[0] + 3, (lbox[1] + lbox[3]) // 2 + 3], fill=col)
 
-        # Center text cleanly
         tw = bd.textlength(name, font=f_node)
         tx = lbox[0] + ((lbox[2] - lbox[0]) - tw) / 2
         ty = lbox[1] + 12
         bd.text((tx, ty), name, font=f_node, fill=TEXT_PRI)
 
-    # Central CPU pins & housing
+    # Central CPU 3D extruded housing + gold/steel pins
+    bd.rounded_rectangle([cpu_box[0] + 6, cpu_box[1] + 6, cpu_box[2] + 6, cpu_box[3] + 6], radius=10, fill=(4, 7, 11), outline=(22, 33, 44), width=1)
     for p_i in range(5):
         py = cpu_box[1] + 22 + p_i * 20
-        bd.rectangle([cpu_box[0] - 6, py - 2, cpu_box[0], py + 2], fill=TEXT_SEC)
-        bd.rectangle([cpu_box[2], py - 2, cpu_box[2] + 6, py + 2], fill=TEXT_SEC)
+        bd.rectangle([cpu_box[0] - 7, py - 2, cpu_box[0], py + 2], fill=TEXT_SEC)
+        bd.rectangle([cpu_box[2], py - 2, cpu_box[2] + 7, py + 2], fill=TEXT_SEC)
     for p_i in range(4):
         px = cpu_box[0] + 28 + p_i * 36
-        bd.rectangle([px - 2, cpu_box[1] - 6, px + 2, cpu_box[1]], fill=TEXT_SEC)
-        bd.rectangle([px - 2, cpu_box[3], px + 2, cpu_box[3] + 6], fill=TEXT_SEC)
+        bd.rectangle([px - 2, cpu_box[1] - 7, px + 2, cpu_box[1]], fill=TEXT_SEC)
+        bd.rectangle([px - 2, cpu_box[3], px + 2, cpu_box[3] + 7], fill=TEXT_SEC)
 
     bd.rounded_rectangle(cpu_box, radius=10, fill=BG_ELEV, outline=CYAN, width=2)
     draw_corner_brackets(bd, (cpu_box[0] - 6, cpu_box[1] - 6, cpu_box[2] + 6, cpu_box[3] + 6), length=12, color=EMERALD, width=2)
 
-    # Footer telemetry legend
-    bd.text((28, H - 30), "ARCH: SYMMETRIC_BUS // BI-DIRECTIONAL SIGNAL TELEMETRY", font=f_sub, fill=TEXT_MUTED)
+    bd.text((28, H - 30), "ARCH: SYMMETRIC_BUS // 11-DOMAIN BI-DIRECTIONAL TELEMETRY", font=f_sub, fill=TEXT_MUTED)
     bd.text((W - 210, H - 30), "CORE: ENGINEER.OS [RN]", font=f_sub, fill=EMERALD)
 
     n_frames = 44
@@ -182,33 +182,29 @@ def generate_engineering_circuit() -> None:
         img = base.copy()
         d = ImageDraw.Draw(img)
 
-        # Animate bi-directional electrical packets along every trace
         for pts, col, phase, _, _ in routes:
-            # Forward packet (domain -> CPU)
             tf = (t + phase) % 1.0
             px, py = _polyline_point(pts, tf)
-            px_t, py_t = _polyline_point(pts, max(0.0, tf - 0.06))
+            px_t, py_t = _polyline_point(pts, max(0.0, tf - 0.08))
             d.line([(px_t, py_t), (px, py)], fill=col, width=2)
             d.ellipse([px - 4, py - 4, px + 4, py + 4], fill=TEXT_PRI, outline=col, width=1)
 
-            # Return echo packet (CPU -> domain)
             tr = 1.0 - ((t + phase + 0.5) % 1.0)
             rx, ry = _polyline_point(pts, tr)
             d.ellipse([rx - 2, ry - 2, rx + 2, ry + 2], fill=col)
 
-        # Central CPU inner die glow pulse
         pulse = 0.5 + 0.5 * math.sin(t * 2 * math.pi)
         die_col = lerp_color(CYAN_DIM, EMERALD, 0.35 + 0.65 * pulse)
         d.rounded_rectangle([cx - 64, cy - 38, cx + 64, cy + 38], radius=6, fill=BG_SEC, outline=die_col, width=2)
         tw_c = d.textlength("ENGINEER.OS", font=f_cpu)
-        d.text((cx - tw_c / 2, cy - 18), "ENGINEER.OS", font=f_cpu, fill=TEXT_PRI)
-        tw_s = d.textlength("CORE PROCESSOR", font=f_sub)
-        d.text((cx - tw_s / 2, cy + 4), "CORE PROCESSOR", font=f_sub, fill=EMERALD)
-        d.ellipse([cx - 4, cy + 22, cx + 4, cy + 30], fill=lerp_color(EMERALD_DIM, EMERALD, pulse))
+        d.text((cx - tw_c / 2, cy - 22), "ENGINEER.OS", font=f_cpu, fill=TEXT_PRI)
+        tw_s = d.textlength("[RN] CORE CPU", font=f_sub)
+        d.text((cx - tw_s / 2, cy + 2), "[RN] CORE CPU", font=f_sub, fill=EMERALD)
+        d.ellipse([cx - 4, cy + 20, cx + 4, cy + 28], fill=lerp_color(EMERALD_DIM, EMERALD, pulse))
 
         frames.append(img)
 
-    save_optimized_gif(frames, ANIM_DIR / "engineering-circuit.gif", durations_ms=110, colors=128)
+    save_optimized_gif(frames, ANIM_DIR / "engineering-circuit.gif", durations_ms=110, colors=128, global_palette=True, delta_tolerance=4)
 
 
 def generate_contribution_circuit() -> None:
@@ -222,12 +218,11 @@ def generate_contribution_circuit() -> None:
     start_date = c_info["start_date"]
     end_date = c_info["end_date"]
 
-    W, H = 880, 360
+    W, H = 880, 380
     f_hdr = load_mono_font(12, bold=True)
     f_sub = load_mono_font(11, bold=False)
     f_cpu = load_mono_font(13, bold=True)
 
-    # Arrange 371 days into 53 columns x 7 rows (column = week, row = day of week)
     cols = 53
     rows = 7
     cell_sz = 11
@@ -236,7 +231,6 @@ def generate_contribution_circuit() -> None:
     gx0 = (W - grid_w) // 2
     gy0 = 66
 
-    # Level palette (PCB LED component brightness)
     level_colors = {
         0: (17, 26, 36),
         1: (16, 78, 54),
@@ -245,7 +239,6 @@ def generate_contribution_circuit() -> None:
         4: EMERALD,
     }
 
-    # Build grid matrix + identify active trace columns for circuit routing into central processor
     cells = []
     active_cols = set()
     for idx, d_rec in enumerate(days[: cols * rows]):
@@ -259,15 +252,13 @@ def generate_contribution_circuit() -> None:
         if lvl >= 2:
             active_cols.add(col)
 
-    # Central CONTRIB_CORE processor at bottom center
-    cpu_cx, cpu_cy = W // 2, 276
-    cpu_box = (cpu_cx - 140, cpu_cy - 34, cpu_cx + 140, cpu_cy + 34)
+    cpu_cx, cpu_cy = W // 2, 290
+    cpu_box = (cpu_cx - 154, cpu_cy - 38, cpu_cx + 154, cpu_cy + 38)
 
-    # Select up to 12 evenly distributed active columns to wire PCB traces down to CONTRIB_CORE
     sorted_act = sorted(active_cols)
     if sorted_act:
-        step = max(1, len(sorted_act) // 10)
-        wired_cols = sorted_act[::step][:10]
+        step = max(1, len(sorted_act) // 12)
+        wired_cols = sorted_act[::step][:12]
     else:
         wired_cols = [10, 20, 30, 40]
 
@@ -275,12 +266,15 @@ def generate_contribution_circuit() -> None:
     grid_bottom_y = gy0 + rows * (cell_sz + gap) - gap
     for wi, wc in enumerate(wired_cols):
         tx = gx0 + wc * (cell_sz + gap) + cell_sz // 2
-        bus_y = grid_bottom_y + 20 + (wi % 3) * 8
-        target_x = cpu_box[0] + 24 + wi * 24
+        bus_y = grid_bottom_y + 20 + (wi % 4) * 7
+        target_x = cpu_box[0] + 22 + wi * 24
         pts = [(tx, grid_bottom_y + 2), (tx, bus_y), (target_x, bus_y), (target_x, cpu_box[1])]
-        trace_routes.append((pts, CYAN if wi % 2 == 0 else EMERALD, wi * 0.14))
+        trace_routes.append((pts, CYAN if wi % 2 == 0 else EMERALD, wi * 0.13))
 
-    # Pre-render static PCB base
+    # Also add lateral side data buses feeding CPU left & right pins
+    trace_routes.append(([(gx0 - 14, gy0 + 48), (64, gy0 + 48), (64, cpu_cy), (cpu_box[0], cpu_cy)], CYAN, 0.25))
+    trace_routes.append(([(gx0 + grid_w + 14, gy0 + 48), (W - 64, gy0 + 48), (W - 64, cpu_cy), (cpu_box[2], cpu_cy)], EMERALD, 0.75))
+
     base = Image.new("RGB", (W, H), BG)
     bd = ImageDraw.Draw(base)
     draw_tech_grid(bd, W, H, step=24, color=GRID_LINE, alpha_scale=0.55)
@@ -288,25 +282,23 @@ def generate_contribution_circuit() -> None:
     bd.text((28, 22), "CONTRIBUTION_CIRCUIT // REAL GITHUB TELEMETRY PCB", font=f_hdr, fill=CYAN)
     bd.text((W - 260, 22), f"WINDOW: {start_date} -> {end_date}", font=f_sub, fill=TEXT_SEC)
 
-    # PCB matrix backplane
+    # 3D beveled matrix backplane
+    bd.rounded_rectangle([gx0 - 11, gy0 - 9, gx0 + grid_w + 17, grid_bottom_y + 15], radius=8, fill=(4, 7, 11), outline=(22, 33, 44), width=1)
     bd.rounded_rectangle([gx0 - 14, gy0 - 12, gx0 + grid_w + 14, grid_bottom_y + 12], radius=8, fill=BG_SEC, outline=BORDER, width=1)
 
-    # Copper PCB traces to processor
     for pts, col, _ in trace_routes:
         bd.line(pts, fill=CYAN_DIM if col == CYAN else EMERALD_DIM, width=2)
         for p in pts[1:-1]:
             bd.ellipse([p[0] - 2, p[1] - 2, p[0] + 2, p[1] + 2], fill=BORDER)
 
-    # Draw SMD pad cells
     for x, y, _, _, lvl, _ in cells:
         c = level_colors.get(lvl, level_colors[0])
         bd.rounded_rectangle([x, y, x + cell_sz, y + cell_sz], radius=2, fill=c, outline=(12, 18, 26))
         if lvl >= 3:
             bd.point((x + 3, y + 3), fill=TEXT_PRI)
 
-    # Bottom metrics strip
-    bd.text((28, H - 30), f"TOTAL: {total:,} CONTRIBUTIONS  |  ACTIVE_DAYS: {active_days}  |  LONGEST_STREAK: {longest_streak}d", font=f_sub, fill=TEXT_PRI)
-    bd.text((W - 180, H - 30), "SOURCE: GITHUB LIVE", font=f_sub, fill=EMERALD)
+    bd.text((28, H - 28), f"TOTAL: {total:,} CONTRIBUTIONS  |  ACTIVE_DAYS: {active_days}  |  LONGEST_STREAK: {longest_streak}d", font=f_sub, fill=TEXT_PRI)
+    bd.text((W - 180, H - 28), "SOURCE: GITHUB LIVE", font=f_sub, fill=EMERALD)
 
     n_frames = 48
     frames: list[Image.Image] = []
@@ -315,38 +307,44 @@ def generate_contribution_circuit() -> None:
         img = base.copy()
         d = ImageDraw.Draw(img)
 
-        # Subtle vertical scanner across contribution PCB
         scan_x = gx0 + int(t * grid_w)
         d.line([(scan_x, gy0 - 6), (scan_x, grid_bottom_y + 6)], fill=CYAN, width=1)
 
-        # Highlight active cells near scanner
         for x, y, _, _, lvl, _ in cells:
             if lvl > 0 and abs((x + cell_sz // 2) - scan_x) < 16:
                 c_hi = lerp_color(level_colors[lvl], CYAN if lvl < 3 else TEXT_PRI, 0.5)
                 d.rounded_rectangle([x, y, x + cell_sz, y + cell_sz], radius=2, fill=c_hi)
 
-        # Animate signal pulses along PCB traces into central processor
         for pts, col, phase in trace_routes:
             pt = (t * 2.0 + phase) % 1.0
             px, py = _polyline_point(pts, pt)
+            px_t, py_t = _polyline_point(pts, max(0.0, pt - 0.08))
+            d.line([(px_t, py_t), (px, py)], fill=col, width=2)
             d.ellipse([px - 3, py - 3, px + 3, py + 3], fill=TEXT_PRI, outline=col, width=1)
 
-        # Central CONTRIB_CORE processor activated by contribution activity
         pulse = 0.5 + 0.5 * math.sin(t * 4 * math.pi)
         core_bd = lerp_color(CYAN, EMERALD, pulse)
+        d.rounded_rectangle([cpu_box[0] + 4, cpu_box[1] + 4, cpu_box[2] + 4, cpu_box[3] + 4], radius=8, fill=(4, 7, 11), outline=(22, 33, 44), width=1)
         d.rounded_rectangle(cpu_box, radius=8, fill=BG_ELEV, outline=core_bd, width=2)
         draw_corner_brackets(d, (cpu_box[0] - 5, cpu_box[1] - 5, cpu_box[2] + 5, cpu_box[3] + 5), length=10, color=EMERALD, width=2)
 
         t1 = f"CONTRIB_CORE // {total:,} OPS"
         tw1 = d.textlength(t1, font=f_cpu)
-        d.text((cpu_cx - tw1 / 2, cpu_cy - 16), t1, font=f_cpu, fill=TEXT_PRI)
+        d.text((cpu_cx - tw1 / 2, cpu_cy - 22), t1, font=f_cpu, fill=TEXT_PRI)
         t2 = f"ACTIVE: {active_days}d  ·  PEAK: {c_info['peak_day'].get('count', 0):,}  ·  STREAK: {longest_streak}d"
         tw2 = d.textlength(t2, font=f_sub)
-        d.text((cpu_cx - tw2 / 2, cpu_cy + 6), t2, font=f_sub, fill=EMERALD)
+        d.text((cpu_cx - tw2 / 2, cpu_cy - 2), t2, font=f_sub, fill=EMERALD)
+
+        # Animated processor load activity bar inside CONTRIB_CORE
+        bar_w = 220
+        bx0 = cpu_cx - bar_w // 2
+        d.rectangle([bx0, cpu_cy + 18, bx0 + bar_w, cpu_cy + 24], fill=BG, outline=BORDER, width=1)
+        act_w = int((0.55 + 0.35 * pulse) * bar_w)
+        d.rectangle([bx0 + 1, cpu_cy + 19, bx0 + act_w, cpu_cy + 23], fill=core_bd)
 
         frames.append(img)
 
-    save_optimized_gif(frames, ANIM_DIR / "contribution-circuit.gif", durations_ms=115, colors=128)
+    save_optimized_gif(frames, ANIM_DIR / "contribution-circuit.gif", durations_ms=115, colors=128, global_palette=True, delta_tolerance=4)
 
 
 if __name__ == "__main__":
