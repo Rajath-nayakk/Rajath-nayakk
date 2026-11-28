@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="assets/animations/identity-fabrication-3d.gif" alt="ENGINEER.OS V2 — Cinematic 3D voxel fabrication of Rajath Nayak's professional identity" width="100%" />
+  <img src="assets/animations/luminous-voxel-identity-3d.gif" alt="ENGINEER.OS V7 — Single-play 3D luminous volumetric voxel reconstruction and 360-degree identity reveal of Rajath Nayak" width="100%" />
   <br/>
-  <sub>ENGINEER.OS v2.0 &middot; Real 3D Blender Fabrication &middot; <a href="assets/animations/identity-fabrication-3d-static.png">Static PNG Fallback</a> &middot; <a href="DOCUMENTATION.md">Architecture Docs</a></sub>
+  <sub>ENGINEER.OS v7.0 &middot; Single-Play Volumetric 3D Luminous Voxel Synthesis &middot; <a href="assets/animations/luminous-voxel-identity-3d-static.png">Static PNG Fallback</a> &middot; <a href="DOCUMENTATION.md">Architecture Docs</a></sub>
 </div>
 
 <br/>
