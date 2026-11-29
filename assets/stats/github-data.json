@@ -4,7 +4,8 @@
     "name": "Rajath Nayak",
     "public_repos": 31,
     "followers": 2,
-    "following": 5
+    "following": 5,
+    "created_at": "2024-07-25T03:46:02Z"
   },
   "total_repos": 31,
   "original_repos_count": 26,
@@ -13,35 +14,24 @@
   "pull_requests": 3,
   "issues": 0,
   "language_repo_counts": {
-    "TypeScript": 7,
     "JavaScript": 6,
-    "Python": 3,
+    "TypeScript": 6,
+    "Python": 4,
     "HTML": 2,
     "PHP": 1,
     "Java": 1
   },
   "recent_repos": [
     {
-      "name": "Cognifyz-Software-Development-Internship",
-      "url": "https://github.com/Rajath-nayakk/Cognifyz-Software-Development-Internship",
+      "name": "Rajath-nayakk",
+      "url": "https://github.com/Rajath-nayakk/Rajath-nayakk",
       "description": "",
       "language": "Python",
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-11-08"
-    },
-    {
-      "name": "Welcome-to-Open-Source",
-      "url": "https://github.com/Rajath-nayakk/Welcome-to-Open-Source",
-      "description": "Make your first PR request! And enter the world of Open Source Contributions \ud83c\udf49",
-      "language": null,
-      "fork": true,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-11-08"
+      "size_kb": 21574,
+      "pushed_at": "2026-11-28"
     },
     {
       "name": "bugissue",
@@ -55,6 +45,28 @@
       "pushed_at": "2026-11-08"
     },
     {
+      "name": "Cognifyz-Software-Development-Internship",
+      "url": "https://github.com/Rajath-nayakk/Cognifyz-Software-Development-Internship",
+      "description": "",
+      "language": "Python",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 67,
+      "pushed_at": "2026-11-08"
+    },
+    {
+      "name": "Welcome-to-Open-Source",
+      "url": "https://github.com/Rajath-nayakk/Welcome-to-Open-Source",
+      "description": "Make your first PR request! And enter the world of Open Source Contributions \ud83c\udf49",
+      "language": null,
+      "fork": true,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1277,
+      "pushed_at": "2026-11-08"
+    },
+    {
       "name": "Blogspace-creation",
       "url": "https://github.com/Rajath-nayakk/Blogspace-creation",
       "description": "",
@@ -62,18 +74,7 @@
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-11-07"
-    },
-    {
-      "name": "solasafe",
-      "url": "https://github.com/Rajath-nayakk/solasafe",
-      "description": "",
-      "language": "TypeScript",
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
+      "size_kb": 176,
       "pushed_at": "2026-11-07"
     },
     {
@@ -84,30 +85,30 @@
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
+      "size_kb": 5827,
+      "pushed_at": "2026-11-07"
+    },
+    {
+      "name": "solasafe",
+      "url": "https://github.com/Rajath-nayakk/solasafe",
+      "description": "",
+      "language": "TypeScript",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 454,
       "pushed_at": "2026-11-07"
     },
     {
       "name": "cyber",
       "url": "https://github.com/Rajath-nayakk/cyber",
       "description": "DBMS",
-      "language": "TypeScript",
+      "language": null,
       "fork": true,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
+      "size_kb": 24617,
       "pushed_at": "2026-11-04"
-    },
-    {
-      "name": "Task-Management-Application",
-      "url": "https://github.com/Rajath-nayakk/Task-Management-Application",
-      "description": "",
-      "language": "TypeScript",
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-10-31"
     },
     {
       "name": "Personal-Portfolio-Website",
@@ -117,132 +118,22 @@
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
+      "size_kb": 1519,
       "pushed_at": "2026-10-31"
     },
     {
-      "name": "rocketride-server",
-      "url": "https://github.com/Rajath-nayakk/rocketride-server",
-      "description": "High-performance AI pipeline engine with a C++ core and 50+ Python-extensible nodes. Build, debug, and scale LLM workflows with 13+ model providers, 8+ vector databases, and agent orchestration, al\u2026",
-      "language": "Python",
-      "fork": true,
+      "name": "Task-Management-Application",
+      "url": "https://github.com/Rajath-nayakk/Task-Management-Application",
+      "description": "",
+      "language": "TypeScript",
+      "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-10-28"
+      "size_kb": 297,
+      "pushed_at": "2026-10-31"
     }
   ],
   "repos": [
-    {
-      "name": "Cognifyz-Software-Development-Internship",
-      "url": "https://github.com/Rajath-nayakk/Cognifyz-Software-Development-Internship",
-      "description": "",
-      "language": "Python",
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-11-08"
-    },
-    {
-      "name": "Welcome-to-Open-Source",
-      "url": "https://github.com/Rajath-nayakk/Welcome-to-Open-Source",
-      "description": "Make your first PR request! And enter the world of Open Source Contributions \ud83c\udf49",
-      "language": null,
-      "fork": true,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-11-08"
-    },
-    {
-      "name": "bugissue",
-      "url": "https://github.com/Rajath-nayakk/bugissue",
-      "description": "",
-      "language": null,
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-11-08"
-    },
-    {
-      "name": "Blogspace-creation",
-      "url": "https://github.com/Rajath-nayakk/Blogspace-creation",
-      "description": "",
-      "language": "JavaScript",
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-11-07"
-    },
-    {
-      "name": "solasafe",
-      "url": "https://github.com/Rajath-nayakk/solasafe",
-      "description": "",
-      "language": "TypeScript",
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-11-07"
-    },
-    {
-      "name": "E-Commerce-Web-Application",
-      "url": "https://github.com/Rajath-nayakk/E-Commerce-Web-Application",
-      "description": "",
-      "language": "PHP",
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-11-07"
-    },
-    {
-      "name": "cyber",
-      "url": "https://github.com/Rajath-nayakk/cyber",
-      "description": "DBMS",
-      "language": "TypeScript",
-      "fork": true,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-11-04"
-    },
-    {
-      "name": "Task-Management-Application",
-      "url": "https://github.com/Rajath-nayakk/Task-Management-Application",
-      "description": "",
-      "language": "TypeScript",
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-10-31"
-    },
-    {
-      "name": "Personal-Portfolio-Website",
-      "url": "https://github.com/Rajath-nayakk/Personal-Portfolio-Website",
-      "description": "",
-      "language": "TypeScript",
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-10-31"
-    },
-    {
-      "name": "rocketride-server",
-      "url": "https://github.com/Rajath-nayakk/rocketride-server",
-      "description": "High-performance AI pipeline engine with a C++ core and 50+ Python-extensible nodes. Build, debug, and scale LLM workflows with 13+ model providers, 8+ vector databases, and agent orchestration, al\u2026",
-      "language": "Python",
-      "fork": true,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-10-28"
-    },
     {
       "name": "Bhuvirakshan",
       "url": "https://github.com/Rajath-nayakk/Bhuvirakshan",
@@ -251,40 +142,106 @@
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
+      "size_kb": 49400,
       "pushed_at": "2026-10-26"
     },
     {
-      "name": "Mechverse",
-      "url": "https://github.com/Rajath-nayakk/Mechverse",
+      "name": "Blogspace-creation",
+      "url": "https://github.com/Rajath-nayakk/Blogspace-creation",
       "description": "",
       "language": "JavaScript",
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-10-26"
+      "size_kb": 176,
+      "pushed_at": "2026-11-07"
     },
     {
-      "name": "nova-browser",
-      "url": "https://github.com/Rajath-nayakk/nova-browser",
+      "name": "bugissue",
+      "url": "https://github.com/Rajath-nayakk/bugissue",
       "description": "",
-      "language": "TypeScript",
+      "language": null,
       "fork": false,
       "stars": 0,
       "forks": 0,
       "size_kb": 0,
-      "pushed_at": "2026-10-25"
+      "pushed_at": "2026-11-08"
     },
     {
-      "name": "mini-redis-java",
-      "url": "https://github.com/Rajath-nayakk/mini-redis-java",
+      "name": "Cognifyz-Software-Development-Internship",
+      "url": "https://github.com/Rajath-nayakk/Cognifyz-Software-Development-Internship",
       "description": "",
-      "language": "Java",
+      "language": "Python",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 67,
+      "pushed_at": "2026-11-08"
+    },
+    {
+      "name": "cyber",
+      "url": "https://github.com/Rajath-nayakk/cyber",
+      "description": "DBMS",
+      "language": null,
+      "fork": true,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 24617,
+      "pushed_at": "2026-11-04"
+    },
+    {
+      "name": "E-Commerce-Web-Application",
+      "url": "https://github.com/Rajath-nayakk/E-Commerce-Web-Application",
+      "description": "",
+      "language": "PHP",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 5827,
+      "pushed_at": "2026-11-07"
+    },
+    {
+      "name": "firstrepo",
+      "url": "https://github.com/Rajath-nayakk/firstrepo",
+      "description": "",
+      "language": null,
       "fork": false,
       "stars": 0,
       "forks": 0,
       "size_kb": 0,
+      "pushed_at": "2025-08-01"
+    },
+    {
+      "name": "gym-backend",
+      "url": "https://github.com/Rajath-nayakk/gym-backend",
+      "description": "",
+      "language": null,
+      "fork": true,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 26,
+      "pushed_at": "2026-05-17"
+    },
+    {
+      "name": "Gym_backend",
+      "url": "https://github.com/Rajath-nayakk/Gym_backend",
+      "description": "",
+      "language": "JavaScript",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 24,
+      "pushed_at": "2026-05-29"
+    },
+    {
+      "name": "hackerrank-orchestrate-october26",
+      "url": "https://github.com/Rajath-nayakk/hackerrank-orchestrate-october26",
+      "description": "",
+      "language": "Python",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2056,
       "pushed_at": "2026-10-25"
     },
     {
@@ -295,52 +252,41 @@
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
+      "size_kb": 425,
       "pushed_at": "2026-10-25"
     },
     {
-      "name": "hackerrank-orchestrate-october26",
-      "url": "https://github.com/Rajath-nayakk/hackerrank-orchestrate-october26",
+      "name": "hello",
+      "url": "https://github.com/Rajath-nayakk/hello",
       "description": "",
-      "language": "Python",
+      "language": "HTML",
       "fork": false,
       "stars": 0,
       "forks": 0,
       "size_kb": 0,
+      "pushed_at": "2025-08-08"
+    },
+    {
+      "name": "Mechverse",
+      "url": "https://github.com/Rajath-nayakk/Mechverse",
+      "description": "",
+      "language": "JavaScript",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 20586,
+      "pushed_at": "2026-10-26"
+    },
+    {
+      "name": "mini-redis-java",
+      "url": "https://github.com/Rajath-nayakk/mini-redis-java",
+      "description": "",
+      "language": "Java",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1982,
       "pushed_at": "2026-10-25"
-    },
-    {
-      "name": "nasiko",
-      "url": "https://github.com/Rajath-nayakk/nasiko",
-      "description": "The Open Runtime for AI Agents",
-      "language": "Rust",
-      "fork": true,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-10-23"
-    },
-    {
-      "name": "rajath-portfolio",
-      "url": "https://github.com/Rajath-nayakk/rajath-portfolio",
-      "description": "",
-      "language": "TypeScript",
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-10-13"
-    },
-    {
-      "name": "Rajath-nayakk",
-      "url": "https://github.com/Rajath-nayakk/Rajath-nayakk",
-      "description": "",
-      "language": null,
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-09-13"
     },
     {
       "name": "Movie-ticket-booking",
@@ -350,63 +296,52 @@
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
+      "size_kb": 85,
       "pushed_at": "2026-08-06"
     },
     {
-      "name": "smartmart-api",
-      "url": "https://github.com/Rajath-nayakk/smartmart-api",
-      "description": "",
-      "language": "JavaScript",
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-07-27"
-    },
-    {
-      "name": "Gym_backend",
-      "url": "https://github.com/Rajath-nayakk/Gym_backend",
-      "description": "",
-      "language": "JavaScript",
-      "fork": false,
-      "stars": 0,
-      "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-05-29"
-    },
-    {
-      "name": "gym-backend",
-      "url": "https://github.com/Rajath-nayakk/gym-backend",
-      "description": "",
-      "language": "JavaScript",
+      "name": "nasiko",
+      "url": "https://github.com/Rajath-nayakk/nasiko",
+      "description": "The Open Runtime for AI Agents",
+      "language": null,
       "fork": true,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-05-17"
+      "size_kb": 33814,
+      "pushed_at": "2026-10-23"
     },
     {
-      "name": "skillassignment",
-      "url": "https://github.com/Rajath-nayakk/skillassignment",
+      "name": "new",
+      "url": "https://github.com/Rajath-nayakk/new",
       "description": "",
       "language": null,
       "fork": false,
       "stars": 0,
       "forks": 0,
       "size_kb": 0,
-      "pushed_at": "2026-05-02"
+      "pushed_at": "2025-08-11"
     },
     {
-      "name": "student-API",
-      "url": "https://github.com/Rajath-nayakk/student-API",
+      "name": "nova-browser",
+      "url": "https://github.com/Rajath-nayakk/nova-browser",
       "description": "",
-      "language": "JavaScript",
+      "language": "TypeScript",
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2026-03-18"
+      "size_kb": 752,
+      "pushed_at": "2026-10-25"
+    },
+    {
+      "name": "Personal-Portfolio-Website",
+      "url": "https://github.com/Rajath-nayakk/Personal-Portfolio-Website",
+      "description": "",
+      "language": "TypeScript",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1519,
+      "pushed_at": "2026-10-31"
     },
     {
       "name": "portfolio",
@@ -416,7 +351,7 @@
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
+      "size_kb": 1905,
       "pushed_at": "2025-10-23"
     },
     {
@@ -431,26 +366,37 @@
       "pushed_at": "2025-08-11"
     },
     {
-      "name": "new",
-      "url": "https://github.com/Rajath-nayakk/new",
+      "name": "Rajath-nayakk",
+      "url": "https://github.com/Rajath-nayakk/Rajath-nayakk",
       "description": "",
-      "language": null,
+      "language": "Python",
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2025-08-11"
+      "size_kb": 21574,
+      "pushed_at": "2026-11-28"
     },
     {
-      "name": "hello",
-      "url": "https://github.com/Rajath-nayakk/hello",
+      "name": "rajath-portfolio",
+      "url": "https://github.com/Rajath-nayakk/rajath-portfolio",
       "description": "",
-      "language": "HTML",
+      "language": "TypeScript",
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2025-08-08"
+      "size_kb": 1781,
+      "pushed_at": "2026-10-13"
+    },
+    {
+      "name": "rocketride-server",
+      "url": "https://github.com/Rajath-nayakk/rocketride-server",
+      "description": "High-performance AI pipeline engine with a C++ core and 50+ Python-extensible nodes. Build, debug, and scale LLM workflows with 13+ model providers, 8+ vector databases, and agent orchestration, all from your IDE. Includes VS Code extension, TypeScript/Python SDKs, and Docker deployment.",
+      "language": null,
+      "fork": true,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 133176,
+      "pushed_at": "2026-10-28"
     },
     {
       "name": "secondrepo",
@@ -464,2253 +410,2272 @@
       "pushed_at": "2025-08-08"
     },
     {
-      "name": "firstrepo",
-      "url": "https://github.com/Rajath-nayakk/firstrepo",
+      "name": "skillassignment",
+      "url": "https://github.com/Rajath-nayakk/skillassignment",
       "description": "",
       "language": null,
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 0,
-      "pushed_at": "2025-08-01"
+      "size_kb": 16,
+      "pushed_at": "2026-05-02"
+    },
+    {
+      "name": "smartmart-api",
+      "url": "https://github.com/Rajath-nayakk/smartmart-api",
+      "description": "",
+      "language": "JavaScript",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 20,
+      "pushed_at": "2026-07-27"
+    },
+    {
+      "name": "solasafe",
+      "url": "https://github.com/Rajath-nayakk/solasafe",
+      "description": "",
+      "language": "TypeScript",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 454,
+      "pushed_at": "2026-11-07"
+    },
+    {
+      "name": "student-API",
+      "url": "https://github.com/Rajath-nayakk/student-API",
+      "description": "",
+      "language": "JavaScript",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2,
+      "pushed_at": "2026-03-18"
+    },
+    {
+      "name": "Task-Management-Application",
+      "url": "https://github.com/Rajath-nayakk/Task-Management-Application",
+      "description": "",
+      "language": "TypeScript",
+      "fork": false,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 297,
+      "pushed_at": "2026-10-31"
+    },
+    {
+      "name": "Welcome-to-Open-Source",
+      "url": "https://github.com/Rajath-nayakk/Welcome-to-Open-Source",
+      "description": "Make your first PR request! And enter the world of Open Source Contributions \ud83c\udf49",
+      "language": null,
+      "fork": true,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1277,
+      "pushed_at": "2026-11-08"
     }
   ],
   "contributions": {
-    "total_last_year": 5187,
-    "active_days": 69,
+    "total_last_year": 5197,
+    "active_days": 70,
     "longest_streak": 57,
-    "current_streak": 0,
+    "current_streak": 1,
     "peak_day": {
       "date": "2026-10-25",
       "level": 4,
       "count": 3886,
-      "ix": 48
+      "ix": 47
     },
-    "start_date": "2025-11-23",
-    "end_date": "2026-11-28",
+    "start_date": "2025-11-30",
+    "end_date": "2026-11-29",
     "days": [
-      {
-        "date": "2025-11-23",
-        "level": 0,
-        "count": 0,
-        "ix": 0
-      },
-      {
-        "date": "2025-11-24",
-        "level": 0,
-        "count": 0,
-        "ix": 0
-      },
-      {
-        "date": "2025-11-25",
-        "level": 0,
-        "count": 0,
-        "ix": 0
-      },
-      {
-        "date": "2025-11-26",
-        "level": 0,
-        "count": 0,
-        "ix": 0
-      },
-      {
-        "date": "2025-11-27",
-        "level": 0,
-        "count": 0,
-        "ix": 0
-      },
-      {
-        "date": "2025-11-28",
-        "level": 0,
-        "count": 0,
-        "ix": 0
-      },
-      {
-        "date": "2025-11-29",
-        "level": 0,
-        "count": 0,
-        "ix": 0
-      },
       {
         "date": "2025-11-30",
         "level": 0,
         "count": 0,
-        "ix": 1
+        "ix": 0
       },
       {
         "date": "2025-12-01",
         "level": 0,
         "count": 0,
-        "ix": 1
+        "ix": 0
       },
       {
         "date": "2025-12-02",
         "level": 0,
         "count": 0,
-        "ix": 1
+        "ix": 0
       },
       {
         "date": "2025-12-03",
         "level": 0,
         "count": 0,
-        "ix": 1
+        "ix": 0
       },
       {
         "date": "2025-12-04",
         "level": 0,
         "count": 0,
-        "ix": 1
+        "ix": 0
       },
       {
         "date": "2025-12-05",
         "level": 0,
         "count": 0,
-        "ix": 1
+        "ix": 0
       },
       {
         "date": "2025-12-06",
         "level": 0,
         "count": 0,
-        "ix": 1
+        "ix": 0
       },
       {
         "date": "2025-12-07",
         "level": 0,
         "count": 0,
-        "ix": 2
+        "ix": 1
       },
       {
         "date": "2025-12-08",
         "level": 0,
         "count": 0,
-        "ix": 2
+        "ix": 1
       },
       {
         "date": "2025-12-09",
         "level": 0,
         "count": 0,
-        "ix": 2
+        "ix": 1
       },
       {
         "date": "2025-12-10",
         "level": 0,
         "count": 0,
-        "ix": 2
+        "ix": 1
       },
       {
         "date": "2025-12-11",
         "level": 0,
         "count": 0,
-        "ix": 2
+        "ix": 1
       },
       {
         "date": "2025-12-12",
         "level": 0,
         "count": 0,
-        "ix": 2
+        "ix": 1
       },
       {
         "date": "2025-12-13",
         "level": 0,
         "count": 0,
-        "ix": 2
+        "ix": 1
       },
       {
         "date": "2025-12-14",
         "level": 0,
         "count": 0,
-        "ix": 3
+        "ix": 2
       },
       {
         "date": "2025-12-15",
         "level": 0,
         "count": 0,
-        "ix": 3
+        "ix": 2
       },
       {
         "date": "2025-12-16",
         "level": 0,
         "count": 0,
-        "ix": 3
+        "ix": 2
       },
       {
         "date": "2025-12-17",
         "level": 0,
         "count": 0,
-        "ix": 3
+        "ix": 2
       },
       {
         "date": "2025-12-18",
         "level": 0,
         "count": 0,
-        "ix": 3
+        "ix": 2
       },
       {
         "date": "2025-12-19",
         "level": 0,
         "count": 0,
-        "ix": 3
+        "ix": 2
       },
       {
         "date": "2025-12-20",
         "level": 0,
         "count": 0,
-        "ix": 3
+        "ix": 2
       },
       {
         "date": "2025-12-21",
         "level": 0,
         "count": 0,
-        "ix": 4
+        "ix": 3
       },
       {
         "date": "2025-12-22",
         "level": 0,
         "count": 0,
-        "ix": 4
+        "ix": 3
       },
       {
         "date": "2025-12-23",
         "level": 0,
         "count": 0,
-        "ix": 4
+        "ix": 3
       },
       {
         "date": "2025-12-24",
         "level": 0,
         "count": 0,
-        "ix": 4
+        "ix": 3
       },
       {
         "date": "2025-12-25",
         "level": 0,
         "count": 0,
-        "ix": 4
+        "ix": 3
       },
       {
         "date": "2025-12-26",
         "level": 0,
         "count": 0,
-        "ix": 4
+        "ix": 3
       },
       {
         "date": "2025-12-27",
         "level": 0,
         "count": 0,
-        "ix": 4
+        "ix": 3
       },
       {
         "date": "2025-12-28",
         "level": 0,
         "count": 0,
-        "ix": 5
+        "ix": 4
       },
       {
         "date": "2025-12-29",
         "level": 0,
         "count": 0,
-        "ix": 5
+        "ix": 4
       },
       {
         "date": "2025-12-30",
         "level": 0,
         "count": 0,
-        "ix": 5
+        "ix": 4
       },
       {
         "date": "2025-12-31",
         "level": 0,
         "count": 0,
-        "ix": 5
+        "ix": 4
       },
       {
         "date": "2026-01-01",
         "level": 0,
         "count": 0,
-        "ix": 5
+        "ix": 4
       },
       {
         "date": "2026-01-02",
         "level": 0,
         "count": 0,
-        "ix": 5
+        "ix": 4
       },
       {
         "date": "2026-01-03",
         "level": 0,
         "count": 0,
-        "ix": 5
+        "ix": 4
       },
       {
         "date": "2026-01-04",
         "level": 0,
         "count": 0,
-        "ix": 6
+        "ix": 5
       },
       {
         "date": "2026-01-05",
         "level": 0,
         "count": 0,
-        "ix": 6
+        "ix": 5
       },
       {
         "date": "2026-01-06",
         "level": 0,
         "count": 0,
-        "ix": 6
+        "ix": 5
       },
       {
         "date": "2026-01-07",
         "level": 0,
         "count": 0,
-        "ix": 6
+        "ix": 5
       },
       {
         "date": "2026-01-08",
         "level": 0,
         "count": 0,
-        "ix": 6
+        "ix": 5
       },
       {
         "date": "2026-01-09",
         "level": 0,
         "count": 0,
-        "ix": 6
+        "ix": 5
       },
       {
         "date": "2026-01-10",
         "level": 0,
         "count": 0,
-        "ix": 6
+        "ix": 5
       },
       {
         "date": "2026-01-11",
         "level": 0,
         "count": 0,
-        "ix": 7
+        "ix": 6
       },
       {
         "date": "2026-01-12",
         "level": 0,
         "count": 0,
-        "ix": 7
+        "ix": 6
       },
       {
         "date": "2026-01-13",
         "level": 0,
         "count": 0,
-        "ix": 7
+        "ix": 6
       },
       {
         "date": "2026-01-14",
         "level": 0,
         "count": 0,
-        "ix": 7
+        "ix": 6
       },
       {
         "date": "2026-01-15",
         "level": 0,
         "count": 0,
-        "ix": 7
+        "ix": 6
       },
       {
         "date": "2026-01-16",
         "level": 0,
         "count": 0,
-        "ix": 7
+        "ix": 6
       },
       {
         "date": "2026-01-17",
         "level": 0,
         "count": 0,
-        "ix": 7
+        "ix": 6
       },
       {
         "date": "2026-01-18",
         "level": 0,
         "count": 0,
-        "ix": 8
+        "ix": 7
       },
       {
         "date": "2026-01-19",
         "level": 0,
         "count": 0,
-        "ix": 8
+        "ix": 7
       },
       {
         "date": "2026-01-20",
         "level": 0,
         "count": 0,
-        "ix": 8
+        "ix": 7
       },
       {
         "date": "2026-01-21",
         "level": 0,
         "count": 0,
-        "ix": 8
+        "ix": 7
       },
       {
         "date": "2026-01-22",
         "level": 0,
         "count": 0,
-        "ix": 8
+        "ix": 7
       },
       {
         "date": "2026-01-23",
         "level": 0,
         "count": 0,
-        "ix": 8
+        "ix": 7
       },
       {
         "date": "2026-01-24",
         "level": 0,
         "count": 0,
-        "ix": 8
+        "ix": 7
       },
       {
         "date": "2026-01-25",
         "level": 0,
         "count": 0,
-        "ix": 9
+        "ix": 8
       },
       {
         "date": "2026-01-26",
         "level": 0,
         "count": 0,
-        "ix": 9
+        "ix": 8
       },
       {
         "date": "2026-01-27",
         "level": 0,
         "count": 0,
-        "ix": 9
+        "ix": 8
       },
       {
         "date": "2026-01-28",
         "level": 0,
         "count": 0,
-        "ix": 9
+        "ix": 8
       },
       {
         "date": "2026-01-29",
         "level": 0,
         "count": 0,
-        "ix": 9
+        "ix": 8
       },
       {
         "date": "2026-01-30",
         "level": 0,
         "count": 0,
-        "ix": 9
+        "ix": 8
       },
       {
         "date": "2026-01-31",
         "level": 0,
         "count": 0,
-        "ix": 9
+        "ix": 8
       },
       {
         "date": "2026-02-01",
         "level": 0,
         "count": 0,
-        "ix": 10
+        "ix": 9
       },
       {
         "date": "2026-02-02",
         "level": 0,
         "count": 0,
-        "ix": 10
+        "ix": 9
       },
       {
         "date": "2026-02-03",
         "level": 0,
         "count": 0,
-        "ix": 10
+        "ix": 9
       },
       {
         "date": "2026-02-04",
         "level": 0,
         "count": 0,
-        "ix": 10
+        "ix": 9
       },
       {
         "date": "2026-02-05",
         "level": 0,
         "count": 0,
-        "ix": 10
+        "ix": 9
       },
       {
         "date": "2026-02-06",
         "level": 0,
         "count": 0,
-        "ix": 10
+        "ix": 9
       },
       {
         "date": "2026-02-07",
         "level": 0,
         "count": 0,
-        "ix": 10
+        "ix": 9
       },
       {
         "date": "2026-02-08",
         "level": 0,
         "count": 0,
-        "ix": 11
+        "ix": 10
       },
       {
         "date": "2026-02-09",
         "level": 0,
         "count": 0,
-        "ix": 11
+        "ix": 10
       },
       {
         "date": "2026-02-10",
         "level": 0,
         "count": 0,
-        "ix": 11
+        "ix": 10
       },
       {
         "date": "2026-02-11",
         "level": 0,
         "count": 0,
-        "ix": 11
+        "ix": 10
       },
       {
         "date": "2026-02-12",
         "level": 0,
         "count": 0,
-        "ix": 11
+        "ix": 10
       },
       {
         "date": "2026-02-13",
         "level": 0,
         "count": 0,
-        "ix": 11
+        "ix": 10
       },
       {
         "date": "2026-02-14",
         "level": 0,
         "count": 0,
-        "ix": 11
+        "ix": 10
       },
       {
         "date": "2026-02-15",
         "level": 0,
         "count": 0,
-        "ix": 12
+        "ix": 11
       },
       {
         "date": "2026-02-16",
         "level": 0,
         "count": 0,
-        "ix": 12
+        "ix": 11
       },
       {
         "date": "2026-02-17",
         "level": 0,
         "count": 0,
-        "ix": 12
+        "ix": 11
       },
       {
         "date": "2026-02-18",
         "level": 0,
         "count": 0,
-        "ix": 12
+        "ix": 11
       },
       {
         "date": "2026-02-19",
         "level": 0,
         "count": 0,
-        "ix": 12
+        "ix": 11
       },
       {
         "date": "2026-02-20",
         "level": 0,
         "count": 0,
-        "ix": 12
+        "ix": 11
       },
       {
         "date": "2026-02-21",
         "level": 0,
         "count": 0,
-        "ix": 12
+        "ix": 11
       },
       {
         "date": "2026-02-22",
         "level": 0,
         "count": 0,
-        "ix": 13
+        "ix": 12
       },
       {
         "date": "2026-02-23",
         "level": 0,
         "count": 0,
-        "ix": 13
+        "ix": 12
       },
       {
         "date": "2026-02-24",
         "level": 0,
         "count": 0,
-        "ix": 13
+        "ix": 12
       },
       {
         "date": "2026-02-25",
         "level": 0,
         "count": 0,
-        "ix": 13
+        "ix": 12
       },
       {
         "date": "2026-02-26",
         "level": 0,
         "count": 0,
-        "ix": 13
+        "ix": 12
       },
       {
         "date": "2026-02-27",
         "level": 0,
         "count": 0,
-        "ix": 13
+        "ix": 12
       },
       {
         "date": "2026-02-28",
         "level": 0,
         "count": 0,
-        "ix": 13
+        "ix": 12
       },
       {
         "date": "2026-03-01",
         "level": 0,
         "count": 0,
-        "ix": 14
+        "ix": 13
       },
       {
         "date": "2026-03-02",
         "level": 0,
         "count": 0,
-        "ix": 14
+        "ix": 13
       },
       {
         "date": "2026-03-03",
         "level": 0,
         "count": 0,
-        "ix": 14
+        "ix": 13
       },
       {
         "date": "2026-03-04",
         "level": 0,
         "count": 0,
-        "ix": 14
+        "ix": 13
       },
       {
         "date": "2026-03-05",
         "level": 0,
         "count": 0,
-        "ix": 14
+        "ix": 13
       },
       {
         "date": "2026-03-06",
         "level": 0,
         "count": 0,
-        "ix": 14
+        "ix": 13
       },
       {
         "date": "2026-03-07",
         "level": 0,
         "count": 0,
-        "ix": 14
+        "ix": 13
       },
       {
         "date": "2026-03-08",
         "level": 0,
         "count": 0,
-        "ix": 15
+        "ix": 14
       },
       {
         "date": "2026-03-09",
         "level": 0,
         "count": 0,
-        "ix": 15
+        "ix": 14
       },
       {
         "date": "2026-03-10",
         "level": 0,
         "count": 0,
-        "ix": 15
+        "ix": 14
       },
       {
         "date": "2026-03-11",
         "level": 0,
         "count": 0,
-        "ix": 15
+        "ix": 14
       },
       {
         "date": "2026-03-12",
         "level": 0,
         "count": 0,
-        "ix": 15
+        "ix": 14
       },
       {
         "date": "2026-03-13",
         "level": 0,
         "count": 0,
-        "ix": 15
+        "ix": 14
       },
       {
         "date": "2026-03-14",
         "level": 0,
         "count": 0,
-        "ix": 15
+        "ix": 14
       },
       {
         "date": "2026-03-15",
         "level": 0,
         "count": 0,
-        "ix": 16
+        "ix": 15
       },
       {
         "date": "2026-03-16",
         "level": 0,
         "count": 0,
-        "ix": 16
+        "ix": 15
       },
       {
         "date": "2026-03-17",
         "level": 0,
         "count": 0,
-        "ix": 16
+        "ix": 15
       },
       {
         "date": "2026-03-18",
         "level": 1,
         "count": 3,
-        "ix": 16
+        "ix": 15
       },
       {
         "date": "2026-03-19",
         "level": 0,
         "count": 0,
-        "ix": 16
+        "ix": 15
       },
       {
         "date": "2026-03-20",
         "level": 0,
         "count": 0,
-        "ix": 16
+        "ix": 15
       },
       {
         "date": "2026-03-21",
         "level": 0,
         "count": 0,
-        "ix": 16
+        "ix": 15
       },
       {
         "date": "2026-03-22",
         "level": 0,
         "count": 0,
-        "ix": 17
+        "ix": 16
       },
       {
         "date": "2026-03-23",
         "level": 0,
         "count": 0,
-        "ix": 17
+        "ix": 16
       },
       {
         "date": "2026-03-24",
         "level": 0,
         "count": 0,
-        "ix": 17
+        "ix": 16
       },
       {
         "date": "2026-03-25",
         "level": 0,
         "count": 0,
-        "ix": 17
+        "ix": 16
       },
       {
         "date": "2026-03-26",
         "level": 0,
         "count": 0,
-        "ix": 17
+        "ix": 16
       },
       {
         "date": "2026-03-27",
         "level": 0,
         "count": 0,
-        "ix": 17
+        "ix": 16
       },
       {
         "date": "2026-03-28",
         "level": 0,
         "count": 0,
-        "ix": 17
+        "ix": 16
       },
       {
         "date": "2026-03-29",
         "level": 0,
         "count": 0,
-        "ix": 18
+        "ix": 17
       },
       {
         "date": "2026-03-30",
         "level": 0,
         "count": 0,
-        "ix": 18
+        "ix": 17
       },
       {
         "date": "2026-03-31",
         "level": 0,
         "count": 0,
-        "ix": 18
+        "ix": 17
       },
       {
         "date": "2026-04-01",
         "level": 0,
         "count": 0,
-        "ix": 18
+        "ix": 17
       },
       {
         "date": "2026-04-02",
         "level": 0,
         "count": 0,
-        "ix": 18
+        "ix": 17
       },
       {
         "date": "2026-04-03",
         "level": 0,
         "count": 0,
-        "ix": 18
+        "ix": 17
       },
       {
         "date": "2026-04-04",
         "level": 0,
         "count": 0,
-        "ix": 18
+        "ix": 17
       },
       {
         "date": "2026-04-05",
         "level": 0,
         "count": 0,
-        "ix": 19
+        "ix": 18
       },
       {
         "date": "2026-04-06",
         "level": 0,
         "count": 0,
-        "ix": 19
+        "ix": 18
       },
       {
         "date": "2026-04-07",
         "level": 0,
         "count": 0,
-        "ix": 19
+        "ix": 18
       },
       {
         "date": "2026-04-08",
         "level": 0,
         "count": 0,
-        "ix": 19
+        "ix": 18
       },
       {
         "date": "2026-04-09",
         "level": 0,
         "count": 0,
-        "ix": 19
+        "ix": 18
       },
       {
         "date": "2026-04-10",
         "level": 0,
         "count": 0,
-        "ix": 19
+        "ix": 18
       },
       {
         "date": "2026-04-11",
         "level": 0,
         "count": 0,
-        "ix": 19
+        "ix": 18
       },
       {
         "date": "2026-04-12",
         "level": 0,
         "count": 0,
-        "ix": 20
+        "ix": 19
       },
       {
         "date": "2026-04-13",
         "level": 0,
         "count": 0,
-        "ix": 20
+        "ix": 19
       },
       {
         "date": "2026-04-14",
         "level": 0,
         "count": 0,
-        "ix": 20
+        "ix": 19
       },
       {
         "date": "2026-04-15",
         "level": 0,
         "count": 0,
-        "ix": 20
+        "ix": 19
       },
       {
         "date": "2026-04-16",
         "level": 0,
         "count": 0,
-        "ix": 20
+        "ix": 19
       },
       {
         "date": "2026-04-17",
         "level": 0,
         "count": 0,
-        "ix": 20
+        "ix": 19
       },
       {
         "date": "2026-04-18",
         "level": 0,
         "count": 0,
-        "ix": 20
+        "ix": 19
       },
       {
         "date": "2026-04-19",
         "level": 0,
         "count": 0,
-        "ix": 21
+        "ix": 20
       },
       {
         "date": "2026-04-20",
         "level": 0,
         "count": 0,
-        "ix": 21
+        "ix": 20
       },
       {
         "date": "2026-04-21",
         "level": 0,
         "count": 0,
-        "ix": 21
+        "ix": 20
       },
       {
         "date": "2026-04-22",
         "level": 0,
         "count": 0,
-        "ix": 21
+        "ix": 20
       },
       {
         "date": "2026-04-23",
         "level": 0,
         "count": 0,
-        "ix": 21
+        "ix": 20
       },
       {
         "date": "2026-04-24",
         "level": 0,
         "count": 0,
-        "ix": 21
+        "ix": 20
       },
       {
         "date": "2026-04-25",
         "level": 0,
         "count": 0,
-        "ix": 21
+        "ix": 20
       },
       {
         "date": "2026-04-26",
         "level": 0,
         "count": 0,
-        "ix": 22
+        "ix": 21
       },
       {
         "date": "2026-04-27",
         "level": 0,
         "count": 0,
-        "ix": 22
+        "ix": 21
       },
       {
         "date": "2026-04-28",
         "level": 0,
         "count": 0,
-        "ix": 22
+        "ix": 21
       },
       {
         "date": "2026-04-29",
         "level": 0,
         "count": 0,
-        "ix": 22
+        "ix": 21
       },
       {
         "date": "2026-04-30",
         "level": 0,
         "count": 0,
-        "ix": 22
+        "ix": 21
       },
       {
         "date": "2026-05-01",
         "level": 0,
         "count": 0,
-        "ix": 22
+        "ix": 21
       },
       {
         "date": "2026-05-02",
         "level": 1,
         "count": 2,
-        "ix": 22
+        "ix": 21
       },
       {
         "date": "2026-05-03",
         "level": 0,
         "count": 0,
-        "ix": 23
+        "ix": 22
       },
       {
         "date": "2026-05-04",
         "level": 0,
         "count": 0,
-        "ix": 23
+        "ix": 22
       },
       {
         "date": "2026-05-05",
         "level": 0,
         "count": 0,
-        "ix": 23
+        "ix": 22
       },
       {
         "date": "2026-05-06",
         "level": 0,
         "count": 0,
-        "ix": 23
+        "ix": 22
       },
       {
         "date": "2026-05-07",
         "level": 0,
         "count": 0,
-        "ix": 23
+        "ix": 22
       },
       {
         "date": "2026-05-08",
         "level": 0,
         "count": 0,
-        "ix": 23
+        "ix": 22
       },
       {
         "date": "2026-05-09",
         "level": 0,
         "count": 0,
-        "ix": 23
+        "ix": 22
       },
       {
         "date": "2026-05-10",
         "level": 0,
         "count": 0,
-        "ix": 24
+        "ix": 23
       },
       {
         "date": "2026-05-11",
         "level": 0,
         "count": 0,
-        "ix": 24
+        "ix": 23
       },
       {
         "date": "2026-05-12",
         "level": 0,
         "count": 0,
-        "ix": 24
+        "ix": 23
       },
       {
         "date": "2026-05-13",
         "level": 0,
         "count": 0,
-        "ix": 24
+        "ix": 23
       },
       {
         "date": "2026-05-14",
         "level": 0,
         "count": 0,
-        "ix": 24
+        "ix": 23
       },
       {
         "date": "2026-05-15",
         "level": 0,
         "count": 0,
-        "ix": 24
+        "ix": 23
       },
       {
         "date": "2026-05-16",
         "level": 0,
         "count": 0,
-        "ix": 24
+        "ix": 23
       },
       {
         "date": "2026-05-17",
         "level": 0,
         "count": 0,
-        "ix": 25
+        "ix": 24
       },
       {
         "date": "2026-05-18",
         "level": 0,
         "count": 0,
-        "ix": 25
+        "ix": 24
       },
       {
         "date": "2026-05-19",
         "level": 0,
         "count": 0,
-        "ix": 25
+        "ix": 24
       },
       {
         "date": "2026-05-20",
         "level": 0,
         "count": 0,
-        "ix": 25
+        "ix": 24
       },
       {
         "date": "2026-05-21",
         "level": 0,
         "count": 0,
-        "ix": 25
+        "ix": 24
       },
       {
         "date": "2026-05-22",
         "level": 0,
         "count": 0,
-        "ix": 25
+        "ix": 24
       },
       {
         "date": "2026-05-23",
         "level": 0,
         "count": 0,
-        "ix": 25
+        "ix": 24
       },
       {
         "date": "2026-05-24",
         "level": 0,
         "count": 0,
-        "ix": 26
+        "ix": 25
       },
       {
         "date": "2026-05-25",
         "level": 0,
         "count": 0,
-        "ix": 26
+        "ix": 25
       },
       {
         "date": "2026-05-26",
         "level": 0,
         "count": 0,
-        "ix": 26
+        "ix": 25
       },
       {
         "date": "2026-05-27",
         "level": 0,
         "count": 0,
-        "ix": 26
+        "ix": 25
       },
       {
         "date": "2026-05-28",
         "level": 0,
         "count": 0,
-        "ix": 26
+        "ix": 25
       },
       {
         "date": "2026-05-29",
         "level": 1,
         "count": 3,
-        "ix": 26
+        "ix": 25
       },
       {
         "date": "2026-05-30",
         "level": 0,
         "count": 0,
-        "ix": 26
+        "ix": 25
       },
       {
         "date": "2026-05-31",
         "level": 0,
         "count": 0,
-        "ix": 27
+        "ix": 26
       },
       {
         "date": "2026-06-01",
         "level": 0,
         "count": 0,
-        "ix": 27
+        "ix": 26
       },
       {
         "date": "2026-06-02",
         "level": 0,
         "count": 0,
-        "ix": 27
+        "ix": 26
       },
       {
         "date": "2026-06-03",
         "level": 0,
         "count": 0,
-        "ix": 27
+        "ix": 26
       },
       {
         "date": "2026-06-04",
         "level": 0,
         "count": 0,
-        "ix": 27
+        "ix": 26
       },
       {
         "date": "2026-06-05",
         "level": 0,
         "count": 0,
-        "ix": 27
+        "ix": 26
       },
       {
         "date": "2026-06-06",
         "level": 0,
         "count": 0,
-        "ix": 27
+        "ix": 26
       },
       {
         "date": "2026-06-07",
         "level": 0,
         "count": 0,
-        "ix": 28
+        "ix": 27
       },
       {
         "date": "2026-06-08",
         "level": 0,
         "count": 0,
-        "ix": 28
+        "ix": 27
       },
       {
         "date": "2026-06-09",
         "level": 0,
         "count": 0,
-        "ix": 28
+        "ix": 27
       },
       {
         "date": "2026-06-10",
         "level": 0,
         "count": 0,
-        "ix": 28
+        "ix": 27
       },
       {
         "date": "2026-06-11",
         "level": 0,
         "count": 0,
-        "ix": 28
+        "ix": 27
       },
       {
         "date": "2026-06-12",
         "level": 0,
         "count": 0,
-        "ix": 28
+        "ix": 27
       },
       {
         "date": "2026-06-13",
         "level": 0,
         "count": 0,
-        "ix": 28
+        "ix": 27
       },
       {
         "date": "2026-06-14",
         "level": 0,
         "count": 0,
-        "ix": 29
+        "ix": 28
       },
       {
         "date": "2026-06-15",
         "level": 0,
         "count": 0,
-        "ix": 29
+        "ix": 28
       },
       {
         "date": "2026-06-16",
         "level": 0,
         "count": 0,
-        "ix": 29
+        "ix": 28
       },
       {
         "date": "2026-06-17",
         "level": 0,
         "count": 0,
-        "ix": 29
+        "ix": 28
       },
       {
         "date": "2026-06-18",
         "level": 0,
         "count": 0,
-        "ix": 29
+        "ix": 28
       },
       {
         "date": "2026-06-19",
         "level": 0,
         "count": 0,
-        "ix": 29
+        "ix": 28
       },
       {
         "date": "2026-06-20",
         "level": 0,
         "count": 0,
-        "ix": 29
+        "ix": 28
       },
       {
         "date": "2026-06-21",
         "level": 0,
         "count": 0,
-        "ix": 30
+        "ix": 29
       },
       {
         "date": "2026-06-22",
         "level": 0,
         "count": 0,
-        "ix": 30
+        "ix": 29
       },
       {
         "date": "2026-06-23",
         "level": 0,
         "count": 0,
-        "ix": 30
+        "ix": 29
       },
       {
         "date": "2026-06-24",
         "level": 0,
         "count": 0,
-        "ix": 30
+        "ix": 29
       },
       {
         "date": "2026-06-25",
         "level": 0,
         "count": 0,
-        "ix": 30
+        "ix": 29
       },
       {
         "date": "2026-06-26",
         "level": 0,
         "count": 0,
-        "ix": 30
+        "ix": 29
       },
       {
         "date": "2026-06-27",
         "level": 0,
         "count": 0,
-        "ix": 30
+        "ix": 29
       },
       {
         "date": "2026-06-28",
         "level": 0,
         "count": 0,
-        "ix": 31
+        "ix": 30
       },
       {
         "date": "2026-06-29",
         "level": 0,
         "count": 0,
-        "ix": 31
+        "ix": 30
       },
       {
         "date": "2026-06-30",
         "level": 0,
         "count": 0,
-        "ix": 31
+        "ix": 30
       },
       {
         "date": "2026-07-01",
         "level": 0,
         "count": 0,
-        "ix": 31
+        "ix": 30
       },
       {
         "date": "2026-07-02",
         "level": 0,
         "count": 0,
-        "ix": 31
+        "ix": 30
       },
       {
         "date": "2026-07-03",
         "level": 0,
         "count": 0,
-        "ix": 31
+        "ix": 30
       },
       {
         "date": "2026-07-04",
         "level": 0,
         "count": 0,
-        "ix": 31
+        "ix": 30
       },
       {
         "date": "2026-07-05",
         "level": 0,
         "count": 0,
-        "ix": 32
+        "ix": 31
       },
       {
         "date": "2026-07-06",
         "level": 0,
         "count": 0,
-        "ix": 32
+        "ix": 31
       },
       {
         "date": "2026-07-07",
         "level": 0,
         "count": 0,
-        "ix": 32
+        "ix": 31
       },
       {
         "date": "2026-07-08",
         "level": 0,
         "count": 0,
-        "ix": 32
+        "ix": 31
       },
       {
         "date": "2026-07-09",
         "level": 0,
         "count": 0,
-        "ix": 32
+        "ix": 31
       },
       {
         "date": "2026-07-10",
         "level": 0,
         "count": 0,
-        "ix": 32
+        "ix": 31
       },
       {
         "date": "2026-07-11",
         "level": 0,
         "count": 0,
-        "ix": 32
+        "ix": 31
       },
       {
         "date": "2026-07-12",
         "level": 0,
         "count": 0,
-        "ix": 33
+        "ix": 32
       },
       {
         "date": "2026-07-13",
         "level": 0,
         "count": 0,
-        "ix": 33
+        "ix": 32
       },
       {
         "date": "2026-07-14",
         "level": 0,
         "count": 0,
-        "ix": 33
+        "ix": 32
       },
       {
         "date": "2026-07-15",
         "level": 0,
         "count": 0,
-        "ix": 33
+        "ix": 32
       },
       {
         "date": "2026-07-16",
         "level": 0,
         "count": 0,
-        "ix": 33
+        "ix": 32
       },
       {
         "date": "2026-07-17",
         "level": 0,
         "count": 0,
-        "ix": 33
+        "ix": 32
       },
       {
         "date": "2026-07-18",
         "level": 0,
         "count": 0,
-        "ix": 33
+        "ix": 32
       },
       {
         "date": "2026-07-19",
         "level": 0,
         "count": 0,
-        "ix": 34
+        "ix": 33
       },
       {
         "date": "2026-07-20",
         "level": 0,
         "count": 0,
-        "ix": 34
+        "ix": 33
       },
       {
         "date": "2026-07-21",
         "level": 0,
         "count": 0,
-        "ix": 34
+        "ix": 33
       },
       {
         "date": "2026-07-22",
         "level": 0,
         "count": 0,
-        "ix": 34
+        "ix": 33
       },
       {
         "date": "2026-07-23",
         "level": 0,
         "count": 0,
-        "ix": 34
+        "ix": 33
       },
       {
         "date": "2026-07-24",
         "level": 0,
         "count": 0,
-        "ix": 34
+        "ix": 33
       },
       {
         "date": "2026-07-25",
         "level": 0,
         "count": 0,
-        "ix": 34
+        "ix": 33
       },
       {
         "date": "2026-07-26",
         "level": 0,
         "count": 0,
-        "ix": 35
+        "ix": 34
       },
       {
         "date": "2026-07-27",
         "level": 1,
         "count": 2,
-        "ix": 35
+        "ix": 34
       },
       {
         "date": "2026-07-28",
         "level": 0,
         "count": 0,
-        "ix": 35
+        "ix": 34
       },
       {
         "date": "2026-07-29",
         "level": 0,
         "count": 0,
-        "ix": 35
+        "ix": 34
       },
       {
         "date": "2026-07-30",
         "level": 0,
         "count": 0,
-        "ix": 35
+        "ix": 34
       },
       {
         "date": "2026-07-31",
         "level": 0,
         "count": 0,
-        "ix": 35
+        "ix": 34
       },
       {
         "date": "2026-08-01",
         "level": 0,
         "count": 0,
-        "ix": 35
+        "ix": 34
       },
       {
         "date": "2026-08-02",
         "level": 0,
         "count": 0,
-        "ix": 36
+        "ix": 35
       },
       {
         "date": "2026-08-03",
         "level": 0,
         "count": 0,
-        "ix": 36
+        "ix": 35
       },
       {
         "date": "2026-08-04",
         "level": 0,
         "count": 0,
-        "ix": 36
+        "ix": 35
       },
       {
         "date": "2026-08-05",
         "level": 0,
         "count": 0,
-        "ix": 36
+        "ix": 35
       },
       {
         "date": "2026-08-06",
         "level": 1,
         "count": 2,
-        "ix": 36
+        "ix": 35
       },
       {
         "date": "2026-08-07",
         "level": 0,
         "count": 0,
-        "ix": 36
+        "ix": 35
       },
       {
         "date": "2026-08-08",
         "level": 0,
         "count": 0,
-        "ix": 36
+        "ix": 35
       },
       {
         "date": "2026-08-09",
         "level": 0,
         "count": 0,
-        "ix": 37
+        "ix": 36
       },
       {
         "date": "2026-08-10",
         "level": 0,
         "count": 0,
-        "ix": 37
+        "ix": 36
       },
       {
         "date": "2026-08-11",
         "level": 0,
         "count": 0,
-        "ix": 37
+        "ix": 36
       },
       {
         "date": "2026-08-12",
         "level": 0,
         "count": 0,
-        "ix": 37
+        "ix": 36
       },
       {
         "date": "2026-08-13",
         "level": 0,
         "count": 0,
-        "ix": 37
+        "ix": 36
       },
       {
         "date": "2026-08-14",
         "level": 0,
         "count": 0,
-        "ix": 37
+        "ix": 36
       },
       {
         "date": "2026-08-15",
         "level": 0,
         "count": 0,
-        "ix": 37
+        "ix": 36
       },
       {
         "date": "2026-08-16",
         "level": 0,
         "count": 0,
-        "ix": 38
+        "ix": 37
       },
       {
         "date": "2026-08-17",
         "level": 0,
         "count": 0,
-        "ix": 38
+        "ix": 37
       },
       {
         "date": "2026-08-18",
         "level": 0,
         "count": 0,
-        "ix": 38
+        "ix": 37
       },
       {
         "date": "2026-08-19",
         "level": 0,
         "count": 0,
-        "ix": 38
+        "ix": 37
       },
       {
         "date": "2026-08-20",
         "level": 0,
         "count": 0,
-        "ix": 38
+        "ix": 37
       },
       {
         "date": "2026-08-21",
         "level": 0,
         "count": 0,
-        "ix": 38
+        "ix": 37
       },
       {
         "date": "2026-08-22",
         "level": 0,
         "count": 0,
-        "ix": 38
+        "ix": 37
       },
       {
         "date": "2026-08-23",
         "level": 0,
         "count": 0,
-        "ix": 39
+        "ix": 38
       },
       {
         "date": "2026-08-24",
         "level": 0,
         "count": 0,
-        "ix": 39
+        "ix": 38
       },
       {
         "date": "2026-08-25",
         "level": 0,
         "count": 0,
-        "ix": 39
+        "ix": 38
       },
       {
         "date": "2026-08-26",
         "level": 0,
         "count": 0,
-        "ix": 39
+        "ix": 38
       },
       {
         "date": "2026-08-27",
         "level": 0,
         "count": 0,
-        "ix": 39
+        "ix": 38
       },
       {
         "date": "2026-08-28",
         "level": 0,
         "count": 0,
-        "ix": 39
+        "ix": 38
       },
       {
         "date": "2026-08-29",
         "level": 0,
         "count": 0,
-        "ix": 39
+        "ix": 38
       },
       {
         "date": "2026-08-30",
         "level": 0,
         "count": 0,
-        "ix": 40
+        "ix": 39
       },
       {
         "date": "2026-08-31",
         "level": 1,
         "count": 8,
-        "ix": 40
+        "ix": 39
       },
       {
         "date": "2026-09-01",
         "level": 1,
         "count": 18,
-        "ix": 40
+        "ix": 39
       },
       {
         "date": "2026-09-02",
         "level": 1,
         "count": 18,
-        "ix": 40
+        "ix": 39
       },
       {
         "date": "2026-09-03",
         "level": 1,
         "count": 18,
-        "ix": 40
+        "ix": 39
       },
       {
         "date": "2026-09-04",
         "level": 1,
         "count": 17,
-        "ix": 40
+        "ix": 39
       },
       {
         "date": "2026-09-05",
         "level": 1,
         "count": 18,
-        "ix": 40
+        "ix": 39
       },
       {
         "date": "2026-09-06",
         "level": 1,
         "count": 18,
-        "ix": 41
+        "ix": 40
       },
       {
         "date": "2026-09-07",
         "level": 1,
         "count": 18,
-        "ix": 41
+        "ix": 40
       },
       {
         "date": "2026-09-08",
         "level": 1,
         "count": 18,
-        "ix": 41
+        "ix": 40
       },
       {
         "date": "2026-09-09",
         "level": 1,
         "count": 18,
-        "ix": 41
+        "ix": 40
       },
       {
         "date": "2026-09-10",
         "level": 1,
         "count": 17,
-        "ix": 41
+        "ix": 40
       },
       {
         "date": "2026-09-11",
         "level": 1,
         "count": 18,
-        "ix": 41
+        "ix": 40
       },
       {
         "date": "2026-09-12",
         "level": 1,
         "count": 18,
-        "ix": 41
+        "ix": 40
       },
       {
         "date": "2026-09-13",
         "level": 2,
         "count": 22,
-        "ix": 42
+        "ix": 41
       },
       {
         "date": "2026-09-14",
         "level": 1,
         "count": 18,
-        "ix": 42
+        "ix": 41
       },
       {
         "date": "2026-09-15",
         "level": 1,
         "count": 18,
-        "ix": 42
+        "ix": 41
       },
       {
         "date": "2026-09-16",
         "level": 1,
         "count": 18,
-        "ix": 42
+        "ix": 41
       },
       {
         "date": "2026-09-17",
         "level": 1,
         "count": 17,
-        "ix": 42
+        "ix": 41
       },
       {
         "date": "2026-09-18",
         "level": 1,
         "count": 18,
-        "ix": 42
+        "ix": 41
       },
       {
         "date": "2026-09-19",
         "level": 2,
         "count": 23,
-        "ix": 42
+        "ix": 41
       },
       {
         "date": "2026-09-20",
         "level": 1,
         "count": 18,
-        "ix": 43
+        "ix": 42
       },
       {
         "date": "2026-09-21",
         "level": 1,
         "count": 18,
-        "ix": 43
+        "ix": 42
       },
       {
         "date": "2026-09-22",
         "level": 1,
         "count": 19,
-        "ix": 43
+        "ix": 42
       },
       {
         "date": "2026-09-23",
         "level": 1,
         "count": 20,
-        "ix": 43
+        "ix": 42
       },
       {
         "date": "2026-09-24",
         "level": 1,
         "count": 17,
-        "ix": 43
+        "ix": 42
       },
       {
         "date": "2026-09-25",
         "level": 1,
         "count": 18,
-        "ix": 43
+        "ix": 42
       },
       {
         "date": "2026-09-26",
         "level": 1,
         "count": 18,
-        "ix": 43
+        "ix": 42
       },
       {
         "date": "2026-09-27",
         "level": 1,
         "count": 18,
-        "ix": 44
+        "ix": 43
       },
       {
         "date": "2026-09-28",
         "level": 1,
         "count": 18,
-        "ix": 44
+        "ix": 43
       },
       {
         "date": "2026-09-29",
         "level": 1,
         "count": 18,
-        "ix": 44
+        "ix": 43
       },
       {
         "date": "2026-09-30",
         "level": 1,
         "count": 18,
-        "ix": 44
+        "ix": 43
       },
       {
         "date": "2026-10-01",
         "level": 1,
         "count": 17,
-        "ix": 44
+        "ix": 43
       },
       {
         "date": "2026-10-02",
         "level": 1,
         "count": 18,
-        "ix": 44
+        "ix": 43
       },
       {
         "date": "2026-10-03",
         "level": 1,
         "count": 18,
-        "ix": 44
+        "ix": 43
       },
       {
         "date": "2026-10-04",
         "level": 1,
         "count": 18,
-        "ix": 45
+        "ix": 44
       },
       {
         "date": "2026-10-05",
         "level": 1,
         "count": 18,
-        "ix": 45
+        "ix": 44
       },
       {
         "date": "2026-10-06",
         "level": 1,
         "count": 18,
-        "ix": 45
+        "ix": 44
       },
       {
         "date": "2026-10-07",
         "level": 1,
         "count": 18,
-        "ix": 45
+        "ix": 44
       },
       {
         "date": "2026-10-08",
         "level": 1,
         "count": 18,
-        "ix": 45
+        "ix": 44
       },
       {
         "date": "2026-10-09",
         "level": 1,
         "count": 17,
-        "ix": 45
+        "ix": 44
       },
       {
         "date": "2026-10-10",
         "level": 1,
         "count": 18,
-        "ix": 45
+        "ix": 44
       },
       {
         "date": "2026-10-11",
         "level": 1,
         "count": 18,
-        "ix": 46
+        "ix": 45
       },
       {
         "date": "2026-10-12",
         "level": 1,
         "count": 18,
-        "ix": 46
+        "ix": 45
       },
       {
         "date": "2026-10-13",
         "level": 1,
         "count": 19,
-        "ix": 46
+        "ix": 45
       },
       {
         "date": "2026-10-14",
         "level": 1,
         "count": 20,
-        "ix": 46
+        "ix": 45
       },
       {
         "date": "2026-10-15",
         "level": 1,
         "count": 17,
-        "ix": 46
+        "ix": 45
       },
       {
         "date": "2026-10-16",
         "level": 1,
         "count": 18,
-        "ix": 46
+        "ix": 45
       },
       {
         "date": "2026-10-17",
         "level": 1,
         "count": 18,
-        "ix": 46
+        "ix": 45
       },
       {
         "date": "2026-10-18",
         "level": 1,
         "count": 18,
-        "ix": 47
+        "ix": 46
       },
       {
         "date": "2026-10-19",
         "level": 1,
         "count": 18,
-        "ix": 47
+        "ix": 46
       },
       {
         "date": "2026-10-20",
         "level": 1,
         "count": 18,
-        "ix": 47
+        "ix": 46
       },
       {
         "date": "2026-10-21",
         "level": 1,
         "count": 17,
-        "ix": 47
+        "ix": 46
       },
       {
         "date": "2026-10-22",
         "level": 1,
         "count": 18,
-        "ix": 47
+        "ix": 46
       },
       {
         "date": "2026-10-23",
         "level": 1,
         "count": 18,
-        "ix": 47
+        "ix": 46
       },
       {
         "date": "2026-10-24",
         "level": 4,
         "count": 85,
-        "ix": 47
+        "ix": 46
       },
       {
         "date": "2026-10-25",
         "level": 4,
         "count": 3886,
-        "ix": 48
+        "ix": 47
       },
       {
         "date": "2026-10-26",
         "level": 3,
         "count": 44,
-        "ix": 48
+        "ix": 47
       },
       {
         "date": "2026-10-27",
         "level": 0,
         "count": 0,
-        "ix": 48
+        "ix": 47
       },
       {
         "date": "2026-10-28",
         "level": 1,
         "count": 2,
-        "ix": 48
+        "ix": 47
       },
       {
         "date": "2026-10-29",
         "level": 0,
         "count": 0,
-        "ix": 48
+        "ix": 47
       },
       {
         "date": "2026-10-30",
         "level": 0,
         "count": 0,
-        "ix": 48
+        "ix": 47
       },
       {
         "date": "2026-10-31",
         "level": 4,
         "count": 65,
-        "ix": 48
+        "ix": 47
       },
       {
         "date": "2026-11-01",
         "level": 1,
         "count": 14,
-        "ix": 49
+        "ix": 48
       },
       {
         "date": "2026-11-02",
         "level": 0,
         "count": 0,
-        "ix": 49
+        "ix": 48
       },
       {
         "date": "2026-11-03",
         "level": 0,
         "count": 0,
-        "ix": 49
+        "ix": 48
       },
       {
         "date": "2026-11-04",
         "level": 0,
         "count": 0,
-        "ix": 49
+        "ix": 48
       },
       {
         "date": "2026-11-05",
         "level": 1,
         "count": 11,
-        "ix": 49
+        "ix": 48
       },
       {
         "date": "2026-11-06",
         "level": 2,
         "count": 41,
-        "ix": 49
+        "ix": 48
       },
       {
         "date": "2026-11-07",
         "level": 3,
         "count": 45,
-        "ix": 49
+        "ix": 48
       },
       {
         "date": "2026-11-08",
         "level": 1,
         "count": 13,
-        "ix": 50
+        "ix": 49
       },
       {
         "date": "2026-11-09",
         "level": 0,
         "count": 0,
-        "ix": 50
+        "ix": 49
       },
       {
         "date": "2026-11-10",
         "level": 0,
         "count": 0,
-        "ix": 50
+        "ix": 49
       },
       {
         "date": "2026-11-11",
         "level": 0,
         "count": 0,
-        "ix": 50
+        "ix": 49
       },
       {
         "date": "2026-11-12",
         "level": 0,
         "count": 0,
-        "ix": 50
+        "ix": 49
       },
       {
         "date": "2026-11-13",
         "level": 0,
         "count": 0,
-        "ix": 50
+        "ix": 49
       },
       {
         "date": "2026-11-14",
         "level": 0,
         "count": 0,
-        "ix": 50
+        "ix": 49
       },
       {
         "date": "2026-11-15",
         "level": 0,
         "count": 0,
-        "ix": 51
+        "ix": 50
       },
       {
         "date": "2026-11-16",
         "level": 0,
         "count": 0,
-        "ix": 51
+        "ix": 50
       },
       {
         "date": "2026-11-17",
         "level": 0,
         "count": 0,
-        "ix": 51
+        "ix": 50
       },
       {
         "date": "2026-11-18",
         "level": 0,
         "count": 0,
-        "ix": 51
+        "ix": 50
       },
       {
         "date": "2026-11-19",
         "level": 0,
         "count": 0,
-        "ix": 51
+        "ix": 50
       },
       {
         "date": "2026-11-20",
         "level": 0,
         "count": 0,
-        "ix": 51
+        "ix": 50
       },
       {
         "date": "2026-11-21",
         "level": 0,
         "count": 0,
-        "ix": 51
+        "ix": 50
       },
       {
         "date": "2026-11-22",
         "level": 0,
         "count": 0,
-        "ix": 52
+        "ix": 51
       },
       {
         "date": "2026-11-23",
         "level": 0,
         "count": 0,
-        "ix": 52
+        "ix": 51
       },
       {
         "date": "2026-11-24",
         "level": 0,
         "count": 0,
-        "ix": 52
+        "ix": 51
       },
       {
         "date": "2026-11-25",
         "level": 0,
         "count": 0,
-        "ix": 52
+        "ix": 51
       },
       {
         "date": "2026-11-26",
         "level": 0,
         "count": 0,
-        "ix": 52
+        "ix": 51
       },
       {
         "date": "2026-11-27",
         "level": 0,
         "count": 0,
-        "ix": 52
+        "ix": 51
       },
       {
         "date": "2026-11-28",
+        "level": 1,
+        "count": 10,
+        "ix": 51
+      },
+      {
+        "date": "2026-11-29",
         "level": 0,
         "count": 0,
         "ix": 52
