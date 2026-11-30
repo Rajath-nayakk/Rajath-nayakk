@@ -2,7 +2,7 @@
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/engineering-lab/hero/hero-dark.gif">
   <source media="(prefers-color-scheme: light)" srcset="assets/engineering-lab/hero/hero-light.gif">
-  <img src="assets/engineering-lab/hero/hero-light.png" alt="Rajath Nayak — Engineering Lab Silicon Core" width="100%">
+  <img src="assets/engineering-lab/hero/hero-light.png" alt="Rajath Nayak — Engineering Lab Personal Portrait & Silicon Core" width="100%">
 </picture>
   <br/>
   <sub>

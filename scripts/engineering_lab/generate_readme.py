@@ -44,7 +44,7 @@ def generate_readme_and_docs() -> tuple[Path, Path]:
         "assets/engineering-lab/hero/hero-dark.gif",
         "assets/engineering-lab/hero/hero-light.gif",
         "assets/engineering-lab/hero/hero-light.png",
-        "Rajath Nayak — Engineering Lab Silicon Core",
+        "Rajath Nayak — Engineering Lab Personal Portrait & Silicon Core",
     )
     motion_pic = _picture(
         "assets/engineering-lab/architecture/systems-in-motion-dark.gif",

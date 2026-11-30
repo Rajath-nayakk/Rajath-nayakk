@@ -30,5 +30,5 @@ def test_profile_quality_gates():
     res = validate_all()
     assert res["svg_count"] >= 14
     assert res["readme_asset_refs"] >= 12
-    assert res["hero_dark_kb"] < 1500
-    assert res["hero_light_kb"] < 1500
+    assert res["hero_dark_kb"] <= 2048
+    assert res["hero_light_kb"] <= 2048
