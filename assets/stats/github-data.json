@@ -30,8 +30,8 @@
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 21574,
-      "pushed_at": "2026-11-28"
+      "size_kb": 21666,
+      "pushed_at": "2026-11-29"
     },
     {
       "name": "bugissue",
@@ -373,8 +373,8 @@
       "fork": false,
       "stars": 0,
       "forks": 0,
-      "size_kb": 21574,
-      "pushed_at": "2026-11-28"
+      "size_kb": 21666,
+      "pushed_at": "2026-11-29"
     },
     {
       "name": "rajath-portfolio",
@@ -480,7 +480,7 @@
     "total_last_year": 5197,
     "active_days": 70,
     "longest_streak": 57,
-    "current_streak": 1,
+    "current_streak": 0,
     "peak_day": {
       "date": "2026-10-25",
       "level": 4,
@@ -488,7 +488,7 @@
       "ix": 47
     },
     "start_date": "2025-11-30",
-    "end_date": "2026-11-29",
+    "end_date": "2026-11-30",
     "days": [
       {
         "date": "2025-11-30",
@@ -2676,6 +2676,12 @@
       },
       {
         "date": "2026-11-29",
+        "level": 0,
+        "count": 0,
+        "ix": 52
+      },
+      {
+        "date": "2026-11-30",
         "level": 0,
         "count": 0,
         "ix": 52
