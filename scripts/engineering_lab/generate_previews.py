@@ -72,7 +72,7 @@ def generate_all_previews() -> dict:
         "/__preview_dark.html": _md_to_html(readme_txt, "dark").encode("utf-8"),
         "/__preview_light.html": _md_to_html(readme_txt, "light").encode("utf-8"),
         "/__before_v7.html": _md_to_html(v7_txt, "dark").encode("utf-8"),
-        "/__hero_test.html": b'<!DOCTYPE html><html><body style="margin:0;background:#0a0d12;"><img src="/assets/engineering-lab/hero/hero-dark.gif" width="960" height="350"></body></html>',
+        "/__hero_test.html": b'<!DOCTYPE html><html><body style="margin:0;background:#0a0d12;"><img src="/assets/engineering-lab/hero/hero-global-identity-dark.gif" width="960" height="350"></body></html>',
         "/__svg_dark.html": b'<!DOCTYPE html><html><body style="margin:0;background:#0a0d12;padding:24px;display:flex;flex-direction:column;gap:20px;"><img src="/assets/engineering-lab/contributions/contribution-city-dark.svg" width="960"><img src="/assets/engineering-lab/knowledge/knowledge-graph-dark.svg" width="960"><img src="/assets/engineering-lab/analytics/activity-dark.svg" width="960"><img src="/assets/engineering-lab/analytics/timeline-dark.svg" width="960"></body></html>',
     }
 
@@ -142,24 +142,24 @@ def generate_all_previews() -> dict:
             p.write_bytes(base64.b64decode(res["data"]))
             return p
 
-        # 1. Desktop Dark 1440 (full & above-the-fold hero wait ~8.8s for 8.0s sequence) & Desktop Light 1440 & 1024 & 768 & Mobile 390
-        p_d_1440 = capture("/__preview_dark.html", 1440, 900, "dark", 8.8, "desktop-dark-1440.png", full_page=True)
-        p_l_1440 = capture("/__preview_light.html", 1440, 900, "light", 8.8, "desktop-light-1440.png", full_page=True)
-        capture("/__preview_dark.html", 1024, 900, "dark", 8.6, "laptop-dark-1024.png", full_page=False)
-        capture("/__preview_dark.html", 768, 900, "dark", 8.6, "tablet-dark-768.png", full_page=False)
-        capture("/__preview_dark.html", 390, 844, "dark", 8.6, "mobile-dark-390.png", full_page=True)
+        # 1. Desktop Dark 1440 (wait ~10.8s for 10.0s global identity single-play) & Desktop Light 1440 & 1024 & 768 & Mobile 390
+        p_d_1440 = capture("/__preview_dark.html", 1440, 900, "dark", 10.8, "desktop-dark-1440.png", full_page=True)
+        p_l_1440 = capture("/__preview_light.html", 1440, 900, "light", 10.8, "desktop-light-1440.png", full_page=True)
+        capture("/__preview_dark.html", 1024, 900, "dark", 10.6, "laptop-dark-1024.png", full_page=False)
+        capture("/__preview_dark.html", 768, 900, "dark", 10.6, "tablet-dark-768.png", full_page=False)
+        capture("/__preview_dark.html", 390, 844, "dark", 10.6, "mobile-dark-390.png", full_page=True)
 
         # 2. Vector SVG full showcase (Contribution City, Knowledge Graph, Activity, Timeline)
         capture("/__svg_dark.html", 1040, 1620, "dark", 1.5, "svgs-dark-sheet.png", full_page=False)
 
-        # 3. Single-play hero freeze verification (2.0s vs 9.0s vs 11.2s)
+        # 3. Single-play hero freeze verification (2.4s vs 11.0s vs 13.2s)
         cdp.call("Emulation.setDeviceMetricsOverride", {"width": 1000, "height": 420, "deviceScaleFactor": 1, "mobile": False})
         cdp.call("Emulation.setEmulatedMedia", {"media": "screen", "features": [{"name": "prefers-color-scheme", "value": "dark"}]})
         cdp.call("Page.navigate", {"url": f"http://127.0.0.1:{port}/__hero_test.html?ts={time.monotonic_ns()}"})
         t0 = time.monotonic()
-        time.sleep(2.0)
+        time.sleep(2.4)
         s1 = base64.b64decode(cdp.call("Page.captureScreenshot", {"format": "png"})["data"])
-        rem = 9.0 - (time.monotonic() - t0)
+        rem = 11.0 - (time.monotonic() - t0)
         if rem > 0:
             time.sleep(rem)
         s2 = base64.b64decode(cdp.call("Page.captureScreenshot", {"format": "png"})["data"])

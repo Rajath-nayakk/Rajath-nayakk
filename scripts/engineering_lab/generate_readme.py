@@ -41,10 +41,10 @@ def generate_readme_and_docs() -> tuple[Path, Path]:
     c_end = contrib_doc["end_date"]
 
     hero_pic = _picture(
-        "assets/engineering-lab/hero/hero-dark.gif",
-        "assets/engineering-lab/hero/hero-light.gif",
-        "assets/engineering-lab/hero/hero-light.png",
-        "Rajath Nayak — Engineering Lab Personal Portrait & Silicon Core",
+        "assets/engineering-lab/hero/hero-global-identity-dark.gif",
+        "assets/engineering-lab/hero/hero-global-identity-light.gif",
+        "assets/engineering-lab/hero/hero-global-identity-light.png",
+        "Rajath Nayak — Global Engineering Identity Profile",
     )
     motion_pic = _picture(
         "assets/engineering-lab/architecture/systems-in-motion-dark.gif",
@@ -107,8 +107,8 @@ def generate_readme_and_docs() -> tuple[Path, Path]:
   <br/>
   <sub>
     <strong>RN / ENGINEERING LAB</strong> &middot;
-    <a href="assets/engineering-lab/hero/hero-dark.png">Static Dark</a> &middot;
-    <a href="assets/engineering-lab/hero/hero-light.png">Static Light</a> &middot;
+    <a href="assets/engineering-lab/hero/hero-global-identity-dark.png">Static Dark</a> &middot;
+    <a href="assets/engineering-lab/hero/hero-global-identity-light.png">Static Light</a> &middot;
     <a href="ARCHITECTURE.md">Lab Architecture</a>
   </sub>
 </div>
@@ -316,6 +316,8 @@ data/engineering-lab/
   ├── contributions.json       # Verified GitHub contribution calendar (GraphQL / HTML fallback)
   └── project-evidence.json    # Executed test counts, live deployment URLs & verified screenshots
 
+scripts/
+  ├── generate_global_identity_hero.py # Dual-theme single-play Global Identity Hero GIFs & PNGs
 scripts/engineering_lab/
   ├── collect_repositories.py  # Rate-limit-aware GitHub REST + snapshot-preserving collector
   ├── collect_contributions.py # GraphQL ContributionCalendar + public HTML fallback collector

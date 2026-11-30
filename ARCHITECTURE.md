@@ -10,6 +10,8 @@ data/engineering-lab/
   ├── contributions.json       # Verified GitHub contribution calendar (GraphQL / HTML fallback)
   └── project-evidence.json    # Executed test counts, live deployment URLs & verified screenshots
 
+scripts/
+  ├── generate_global_identity_hero.py # Dual-theme single-play Global Identity Hero GIFs & PNGs
 scripts/engineering_lab/
   ├── collect_repositories.py  # Rate-limit-aware GitHub REST + snapshot-preserving collector
   ├── collect_contributions.py # GraphQL ContributionCalendar + public HTML fallback collector

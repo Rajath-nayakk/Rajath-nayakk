@@ -1,14 +1,14 @@
 <div align="center">
   <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/engineering-lab/hero/hero-dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="assets/engineering-lab/hero/hero-light.gif">
-  <img src="assets/engineering-lab/hero/hero-light.png" alt="Rajath Nayak — Engineering Lab Personal Portrait & Silicon Core" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/engineering-lab/hero/hero-global-identity-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="assets/engineering-lab/hero/hero-global-identity-light.gif">
+  <img src="assets/engineering-lab/hero/hero-global-identity-light.png" alt="Rajath Nayak — Global Engineering Identity Profile" width="100%">
 </picture>
   <br/>
   <sub>
     <strong>RN / ENGINEERING LAB</strong> &middot;
-    <a href="assets/engineering-lab/hero/hero-dark.png">Static Dark</a> &middot;
-    <a href="assets/engineering-lab/hero/hero-light.png">Static Light</a> &middot;
+    <a href="assets/engineering-lab/hero/hero-global-identity-dark.png">Static Dark</a> &middot;
+    <a href="assets/engineering-lab/hero/hero-global-identity-light.png">Static Light</a> &middot;
     <a href="ARCHITECTURE.md">Lab Architecture</a>
   </sub>
 </div>

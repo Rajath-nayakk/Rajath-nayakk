@@ -44,8 +44,8 @@ def validate_all() -> dict:
 
     # 4. Validate single-play hero GIFs + static PNG fallbacks + decoded final parity
     for mode in ("dark", "light"):
-        gp = HERO_DIR / f"hero-{mode}.gif"
-        pp = HERO_DIR / f"hero-{mode}.png"
+        gp = HERO_DIR / f"hero-global-identity-{mode}.gif"
+        pp = HERO_DIR / f"hero-global-identity-{mode}.png"
         raw = gp.read_bytes()
         assert b"NETSCAPE2.0" not in raw, f"NETSCAPE2.0 loop block found in {gp.name}"
         assert b"ANIMEXTS1.0" not in raw, f"ANIMEXTS1.0 loop block found in {gp.name}"
@@ -75,8 +75,8 @@ def validate_all() -> dict:
     summary = {
         "readme_asset_refs": len(local_refs),
         "svg_count": len(svgs),
-        "hero_dark_kb": round((HERO_DIR / "hero-dark.gif").stat().st_size / 1024, 1),
-        "hero_light_kb": round((HERO_DIR / "hero-light.gif").stat().st_size / 1024, 1),
+        "hero_dark_kb": round((HERO_DIR / "hero-global-identity-dark.gif").stat().st_size / 1024, 1),
+        "hero_light_kb": round((HERO_DIR / "hero-global-identity-light.gif").stat().st_size / 1024, 1),
         "repos_verified": len(repos_doc["repositories"]),
         "contributions_total": contrib_doc["total_contributions"],
     }
