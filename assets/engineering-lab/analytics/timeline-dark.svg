@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 236" width="100%" role="img" aria-label="Chronological Engineering Timeline from Verified Repository History">
+  <rect x="0.75" y="0.75" width="958.5" height="234.5" rx="12" fill="#10151C" stroke="#28323D" stroke-width="1.5"/>
+  <text x="28" y="34" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#5EEAD4">CHRONOLOGICAL ENGINEERING TIMELINE // GIT HISTORY DERIVED</text>
+  <text x="932" y="34" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#758292">2024 - 2026</text>
+  <line x1="28" y1="47" x2="932" y2="47" stroke="#28323D" stroke-width="1"/>
+  <line x1="96" y1="108" x2="864" y2="108" stroke="#28323D" stroke-width="2"/><circle cx="108.0" cy="108" r="7" fill="#10151C" stroke="#5EEAD4" stroke-width="2.5"/>
+<text x="108.0" y="88" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#5EEAD4">2024-07</text>
+<text x="108.0" y="136" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F0F4F8">GitHub Joined</text>
+<text x="108.0" y="154" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#A0ACBA">Foundations in</text>
+<text x="108.0" y="169" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#A0ACBA">C, C++, HTML</text><circle cx="294.0" cy="108" r="7" fill="#10151C" stroke="#60A5FA" stroke-width="2.5"/>
+<text x="294.0" y="88" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#60A5FA">2025-10</text>
+<text x="294.0" y="136" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F0F4F8">First Web Stack</text>
+<text x="294.0" y="154" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#A0ACBA">Portfolio &amp;</text>
+<text x="294.0" y="169" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#A0ACBA">Node.js APIs</text><circle cx="480.0" cy="108" r="7" fill="#10151C" stroke="#5EEAD4" stroke-width="2.5"/>
+<text x="480.0" y="88" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#5EEAD4">2026-09</text>
+<text x="480.0" y="136" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F0F4F8">HackHub</text>
+<text x="480.0" y="154" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#A0ACBA">Squad discovery</text>
+<text x="480.0" y="169" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#A0ACBA">&amp; web platform</text><circle cx="666.0" cy="108" r="7" fill="#10151C" stroke="#60A5FA" stroke-width="2.5"/>
+<text x="666.0" y="88" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#60A5FA">2026-10</text>
+<text x="666.0" y="136" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F0F4F8">Systems &amp; AI</text>
+<text x="666.0" y="154" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#A0ACBA">MiniRedis Java,</text>
+<text x="666.0" y="169" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#A0ACBA">NOVA, Bhuvirakshan</text><circle cx="852.0" cy="108" r="7" fill="#10151C" stroke="#5EEAD4" stroke-width="2.5"/>
+<text x="852.0" y="88" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#5EEAD4">2026-11</text>
+<text x="852.0" y="136" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F0F4F8">Security &amp; Web3</text>
+<text x="852.0" y="154" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#A0ACBA">SolSafe Devnet,</text>
+<text x="852.0" y="169" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#A0ACBA">CyberFusion, TaskBuddy</text>
+  <text x="28" y="220" font-family="Consolas, monospace" font-size="10" fill="#758292">Milestones trace public repository creation and verified push activity across github.com/Rajath-nayakk.</text>
+</svg>

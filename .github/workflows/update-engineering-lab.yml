@@ -1,0 +1,55 @@
+name: Update Engineering Lab Telemetry & Dynamic Visuals
+
+on:
+  schedule:
+    - cron: "45 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: engineering-lab-telemetry
+  cancel-in-progress: true
+
+jobs:
+  refresh-engineering-lab:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Set up Python
+        uses: actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38 # v5.4.0
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Refresh GitHub data & dynamic visualizations
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python -m scripts.engineering_lab.collect_repositories
+          python -m scripts.engineering_lab.collect_contributions
+          python -m scripts.engineering_lab.validate_project_data
+          python -m scripts.engineering_lab.generate_contribution_city
+          python -m scripts.engineering_lab.generate_analytics
+          python -m scripts.engineering_lab.generate_readme
+          python -m scripts.engineering_lab.validate_profile
+
+      - name: Commit verified changes if present
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/engineering-lab/ assets/engineering-lab/contributions/ assets/engineering-lab/analytics/ README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(engineering-lab): refresh verified metrics and contribution city"
+            git push
+          else
+            echo "No Engineering Lab data changes detected."
+          fi

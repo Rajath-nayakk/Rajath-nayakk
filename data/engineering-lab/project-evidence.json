@@ -1,0 +1,189 @@
+{
+  "generated_at": "2026-11-30T15:33:02.172353+00:00",
+  "verified_identity": {
+    "name": "Rajath Nayak",
+    "username": "Rajath-nayakk",
+    "education": "B.E. Computer Science & Engineering, Sahyadri College of Engineering and Management, Mangaluru",
+    "email": "rajathnayak2006@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/rajath-nayak-601678335/",
+    "leetcode": "https://leetcode.com/u/Rajath_nayak/",
+    "portfolio": "https://rajath-portfolio-ashen.vercel.app",
+    "discord": "https://discord.gg/rajath0074",
+    "instagram": "https://instagram.com/rajath_nayak__"
+  },
+  "flagship_projects": [
+    {
+      "id": "mini-redis-java",
+      "title": "MiniRedis Java",
+      "subtitle": "Educational In-Memory Database Engine (Java 21)",
+      "ownership": "Original solo repository",
+      "repo_url": "https://github.com/Rajath-nayakk/mini-redis-java",
+      "source_commit": "ca11692",
+      "license": "MIT",
+      "ci_present": true,
+      "docs_present": true,
+      "test_execution": {
+        "executed_locally": true,
+        "runner": "Maven Wrapper (mvnw) + JUnit 5 + JaCoCo",
+        "test_status": "passed",
+        "tests_passed": 82,
+        "tests_failed": 0,
+        "tests_skipped": 0,
+        "verified_at": "2026-11-30T15:28:08Z"
+      },
+      "screenshot": "assets/engineering-lab/projects/miniredis-cli-demo.png",
+      "stack": [
+        "Java 21",
+        "TCP Sockets",
+        "RESP2",
+        "ConcurrentHashMap",
+        "AOF Persistence",
+        "JUnit 5"
+      ],
+      "summary": "Educational Redis-inspired database built from scratch in Java 21 without external runtime frameworks: streaming RESP2 parser, thread-safe storage, passive/active TTL eviction, AOF persistence with crash recovery, MULTI/EXEC transactions, and AUTH."
+    },
+    {
+      "id": "cyber",
+      "title": "CyberFusion",
+      "subtitle": "AI Cybersecurity & Digital Forensics Platform",
+      "ownership": "Team / Forked Repository (upstream: Pavan-2005-K/cyber)",
+      "repo_url": "https://github.com/Rajath-nayakk/cyber",
+      "live_url": "https://cyber-eight-mauve.vercel.app",
+      "source_commit": "d608798",
+      "license": "Unspecified",
+      "ci_present": false,
+      "docs_present": true,
+      "test_execution": {
+        "executed_locally": false,
+        "note": "9 backend pytest test modules present (auth, evidence, integrity chain creation/verification, checkpoint signing); live frontend verified HTTP 200"
+      },
+      "screenshot": "assets/engineering-lab/projects/cyberfusion-live.png",
+      "stack": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "Python",
+        "Supabase PostgreSQL",
+        "SHA-256 / Ed25519"
+      ],
+      "summary": "Collaborative DBMS/security project combining case management, SHA-256 evidence integrity chains with Ed25519 checkpoint signing, FastAPI analysis modules, and PDF investigation reports."
+    },
+    {
+      "id": "nova-browser",
+      "title": "NOVA Browser",
+      "subtitle": "Privacy-Focused Desktop Web Browser (Electron + React 19)",
+      "ownership": "Original repository",
+      "repo_url": "https://github.com/Rajath-nayakk/nova-browser",
+      "source_commit": "a63c981",
+      "license": "MIT",
+      "ci_present": true,
+      "docs_present": true,
+      "test_execution": {
+        "executed_locally": false,
+        "note": "Vitest unit & security test suite present in tests/ with GitHub Actions CI (.github/workflows/ci.yml); PRIVACY.md documents local isolation boundaries"
+      },
+      "stack": [
+        "Electron",
+        "React 19",
+        "TypeScript",
+        "Ghostery Adblocker",
+        "AES-256-GCM",
+        "PBKDF2"
+      ],
+      "summary": "Desktop browser integrating local filter-list blocking, offline threat lookup, ephemeral in-memory private partitions, AES-256-GCM vault storage, and optional Tor SOCKS5 routing with explicit privacy boundary disclosures."
+    },
+    {
+      "id": "solasafe",
+      "title": "SolSafe",
+      "subtitle": "Solana Devnet Pre-Signing Transaction Assistant",
+      "ownership": "Original repository (Devnet Prototype)",
+      "repo_url": "https://github.com/Rajath-nayakk/solasafe",
+      "live_url": "https://solsafe-rajath-creates-projects.vercel.app",
+      "source_commit": "00b0129",
+      "license": "MIT",
+      "ci_present": false,
+      "docs_present": true,
+      "test_execution": {
+        "executed_locally": false,
+        "note": "Vitest test files present (test/risk.test.ts, test/llm.test.ts); live Solana Devnet prototype verified HTTP 200"
+      },
+      "screenshot": "assets/engineering-lab/projects/solsafe-live.png",
+      "stack": [
+        "Next.js 15",
+        "TypeScript",
+        "Solana Web3.js (Devnet)",
+        "Zod",
+        "Gemini / Claude"
+      ],
+      "summary": "Pre-signing Solana Devnet assistant that compiles English intents into VersionedTransactions, simulates execution on Devnet RPC, evaluates deterministic risk rules (drainers, rent reserve, Token-2022 hooks), and generates plain-English explanations."
+    }
+  ],
+  "secondary_projects": [
+    {
+      "id": "Bhuvirakshan",
+      "title": "Bhuvirakshan",
+      "repo_url": "https://github.com/Rajath-nayakk/Bhuvirakshan",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "PyTorch",
+        "Leaflet",
+        "Docker"
+      ],
+      "note": "Multi-phase geospatial AI conservation pipeline (Siamese U-Net change detection, acoustic event detection, risk fusion, SQLite API) with 8 pytest modules."
+    },
+    {
+      "id": "hackhub",
+      "title": "HackHub",
+      "repo_url": "https://github.com/Rajath-nayakk/hackhub",
+      "live_url": "https://hackhub-rosy.vercel.app",
+      "screenshot": "assets/engineering-lab/projects/hackhub-live.png",
+      "stack": [
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "note": "Hackathon discovery & teammate matchmaking platform with live Vercel deployment."
+    },
+    {
+      "id": "Task-Management-Application",
+      "title": "TaskBuddy",
+      "repo_url": "https://github.com/Rajath-nayakk/Task-Management-Application",
+      "live_url": "https://frontend-ten-ashen-s5jgsdkqkc.vercel.app",
+      "screenshot": "assets/engineering-lab/projects/taskbuddy-live.png",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Socket.IO",
+        "Express"
+      ],
+      "note": "Real-time task synchronization workspace deployed on Vercel & Render."
+    },
+    {
+      "id": "rajath-portfolio",
+      "title": "Personal Portfolio",
+      "repo_url": "https://github.com/Rajath-nayakk/rajath-portfolio",
+      "live_url": "https://rajath-portfolio-ashen.vercel.app",
+      "screenshot": "assets/engineering-lab/projects/portfolio-live.png",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Framer Motion"
+      ],
+      "note": "Companion web portfolio deployed live on Vercel."
+    },
+    {
+      "id": "Mechverse",
+      "title": "Mechverse",
+      "repo_url": "https://github.com/Rajath-nayakk/Mechverse",
+      "stack": [
+        "JavaScript",
+        "C++",
+        "Unreal Engine"
+      ],
+      "note": "Automotive engineering & electrical diagnostics simulation workspace."
+    }
+  ]
+}
