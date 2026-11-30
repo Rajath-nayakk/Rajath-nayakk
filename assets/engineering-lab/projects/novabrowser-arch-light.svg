@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="100%" role="img" aria-label="NOVA Browser — Main Process Isolation Architecture">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+  </defs>
+  <rect x="0.75" y="0.75" width="758.5" height="248.5" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+  <text x="20" y="28" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#0F766E">PRIVACY // ELECTRON</text>
+  <text x="740" y="28" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">NOVA Browser — Main Process Isolation Architecture</text>
+  <line x1="20" y1="39" x2="740" y2="39" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="250" y="54" width="260" height="48" rx="7" fill="#F0F3F6" stroke="#2563EB" stroke-width="1.3"/>
+<text x="380.0" y="76" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">Browser Interface (React 19)</text>
+<text x="380.0" y="93" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">Multi-Profile Tabs &amp; Controls</text>
+  <rect x="230" y="118" width="300" height="46" rx="7" fill="#F0F3F6" stroke="#0F766E" stroke-width="1.3"/>
+<text x="380.0" y="140" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">Electron Main Process</text>
+<text x="380.0" y="157" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">IPC Gate &amp; Partition Coordinator</text>
+  <line x1="380" y1="102" x2="380" y2="115" stroke="#0F766E" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="24" y="186" width="166" height="48" rx="7" fill="#F0F3F6" stroke="#2563EB" stroke-width="1.3"/>
+<text x="107.0" y="208" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">Session Isolation</text>
+<text x="107.0" y="225" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">RAM Incognito Partitions</text>
+  <rect x="206" y="186" width="166" height="48" rx="7" fill="#F0F3F6" stroke="#0F766E" stroke-width="1.3"/>
+<text x="289.0" y="208" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">Request Filtering</text>
+<text x="289.0" y="225" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">@ghostery/adblocker</text>
+  <rect x="388" y="186" width="166" height="48" rx="7" fill="#F0F3F6" stroke="#2563EB" stroke-width="1.3"/>
+<text x="471.0" y="208" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">Offline Sentinel</text>
+<text x="471.0" y="225" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">Local threats.json Check</text>
+  <rect x="570" y="186" width="166" height="48" rx="7" fill="#F0F3F6" stroke="#0F766E" stroke-width="1.3"/>
+<text x="653.0" y="208" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">Encrypted Vault</text>
+<text x="653.0" y="225" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">AES-256-GCM + PBKDF2</text>
+  <path d="M 380 164 L 380 175 M 107 175 L 653 175 M 107 175 L 107 183 M 289 175 L 289 183 M 471 175 L 471 183 M 653 175 L 653 183" fill="none" stroke="#0F766E" stroke-width="1.5"/>
+</svg>

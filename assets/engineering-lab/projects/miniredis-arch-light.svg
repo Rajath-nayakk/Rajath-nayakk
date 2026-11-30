@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="100%" role="img" aria-label="MiniRedis Java — Request &amp; Persistence Pipeline">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F766E"/>
+    </marker>
+  </defs>
+  <rect x="0.75" y="0.75" width="758.5" height="258.5" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+  <text x="20" y="28" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#0F766E">SYSTEMS // JAVA 21</text>
+  <text x="740" y="28" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">MiniRedis Java — Request &amp; Persistence Pipeline</text>
+  <line x1="20" y1="39" x2="740" y2="39" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="24" y="62" width="130" height="52" rx="7" fill="#F0F3F6" stroke="#2563EB" stroke-width="1.3"/>
+<text x="89.0" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">Redis CLI</text>
+<text x="89.0" y="101" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">TCP Client</text>
+  <rect x="190" y="62" width="146" height="52" rx="7" fill="#F0F3F6" stroke="#0F766E" stroke-width="1.3"/>
+<text x="263.0" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">TCP Server</text>
+<text x="263.0" y="101" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">SO_REUSEADDR Pool</text>
+  <rect x="372" y="62" width="162" height="52" rx="7" fill="#F0F3F6" stroke="#2563EB" stroke-width="1.3"/>
+<text x="453.0" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">RESP2 Parser</text>
+<text x="453.0" y="101" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">Streaming Decoder</text>
+  <rect x="570" y="62" width="164" height="52" rx="7" fill="#F0F3F6" stroke="#0F766E" stroke-width="1.3"/>
+<text x="652.0" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">Dispatcher</text>
+<text x="652.0" y="101" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">MULTI / AUTH / EXEC</text>
+  <line x1="154" y1="88" x2="187" y2="88" stroke="#0F766E" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="336" y1="88" x2="369" y2="88" stroke="#0F766E" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="534" y1="88" x2="567" y2="88" stroke="#0F766E" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="110" y="174" width="172" height="54" rx="7" fill="#F0F3F6" stroke="#0F766E" stroke-width="1.3"/>
+<text x="196.0" y="196" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">Concurrent Store</text>
+<text x="196.0" y="213" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">String/List/Set/Hash</text>
+  <rect x="304" y="174" width="162" height="54" rx="7" fill="#F0F3F6" stroke="#2563EB" stroke-width="1.3"/>
+<text x="385.0" y="196" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">TTL Engine</text>
+<text x="385.0" y="213" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">Passive + Active Purge</text>
+  <rect x="488" y="174" width="186" height="54" rx="7" fill="#F0F3F6" stroke="#0F766E" stroke-width="1.3"/>
+<text x="581.0" y="196" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#17212B">AOF Persistence</text>
+<text x="581.0" y="213" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" fill="#475569">fsync + Crash Replay</text>
+  <path d="M 652 114 L 652 142 L 196 142 L 196 171" fill="none" stroke="#0F766E" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M 385 142 L 385 171" fill="none" stroke="#0F766E" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M 581 142 L 581 171" fill="none" stroke="#0F766E" stroke-width="1.5" marker-end="url(#arr)"/>
+</svg>
