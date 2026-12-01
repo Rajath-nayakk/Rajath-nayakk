@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-30T15:21:41.065400+00:00",
+  "collected_at": "2026-12-01T21:58:06.480420+00:00",
   "source": "github_rest_api",
   "username": "Rajath-nayakk",
   "user": {
@@ -19,15 +19,17 @@
     "forked_repos": 5,
     "total_stars": 0,
     "languages_bytes_original": {
-      "TypeScript": 1751410,
-      "Python": 956951,
-      "JavaScript": 605852,
+      "TypeScript": 2293285,
+      "Python": 1363852,
+      "JavaScript": 1124793,
+      "PHP": 389553,
       "Java": 188149,
-      "HTML": 90214,
-      "CSS": 58019,
+      "CSS": 101229,
+      "HTML": 100359,
       "C++": 43368,
       "Jupyter Notebook": 4750,
       "Shell": 3791,
+      "Hack": 1609,
       "Dockerfile": 1218,
       "C#": 1214,
       "C": 93
@@ -41,36 +43,40 @@
       "description": "",
       "primary_language": "Python",
       "languages_bytes": {
-        "Python": 282197
+        "Python": 437399
       },
       "default_branch": "main",
       "private": false,
       "fork": false,
       "created_at": "2026-08-31T16:40:25Z",
       "updated_at": "2026-11-28T14:12:22Z",
-      "pushed_at": "2026-11-30T14:12:46Z",
+      "pushed_at": "2026-11-30T16:53:58Z",
       "license": null,
       "homepage": "",
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
-      "size_kb": 21689,
+      "size_kb": 35821,
       "has_readme": true,
       "has_docs": true,
-      "has_tests": false,
+      "has_tests": true,
       "ci_workflows": [
+        "update-engineering-lab.yml",
         "update-profile.yml"
       ],
       "releases": [],
       "root_entries": [
         ".github",
         ".gitignore",
+        "ARCHITECTURE.md",
         "DOCUMENTATION.md",
         "README.md",
         "assets",
         "backup",
+        "data",
         "requirements.txt",
-        "scripts"
+        "scripts",
+        "tests"
       ]
     },
     {
@@ -79,7 +85,9 @@
       "html_url": "https://github.com/Rajath-nayakk/Cognifyz-Software-Development-Internship",
       "description": "",
       "primary_language": "Python",
-      "languages_bytes": {},
+      "languages_bytes": {
+        "Python": 117797
+      },
       "default_branch": "main",
       "private": false,
       "fork": false,
@@ -92,12 +100,21 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 67,
-      "has_readme": false,
+      "has_readme": true,
       "has_docs": false,
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        ".gitignore",
+        "Level-1-Beginner",
+        "Level-2-Intermediate",
+        "Level-3-Advanced",
+        "README.md",
+        "Task-1-Number-Guessing-Game",
+        "requirements.txt",
+        "run_all_tests.py"
+      ]
     },
     {
       "name": "Welcome-to-Open-Source",
@@ -118,12 +135,21 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 1277,
-      "has_readme": false,
+      "has_readme": true,
       "has_docs": false,
       "has_tests": false,
-      "ci_workflows": [],
+      "ci_workflows": [
+        "pull_request_validation.yml",
+        "validate_pr.py"
+      ],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        ".DS_Store",
+        ".github",
+        ".vs",
+        "CONTRIBUTING.md",
+        "README.md"
+      ]
     },
     {
       "name": "bugissue",
@@ -157,7 +183,11 @@
       "html_url": "https://github.com/Rajath-nayakk/Blogspace-creation",
       "description": "",
       "primary_language": "JavaScript",
-      "languages_bytes": {},
+      "languages_bytes": {
+        "JavaScript": 256673,
+        "CSS": 5630,
+        "HTML": 990
+      },
       "default_branch": "main",
       "private": false,
       "fork": false,
@@ -170,12 +200,21 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 176,
-      "has_readme": false,
+      "has_readme": true,
       "has_docs": false,
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        ".gitignore",
+        "README.md",
+        "backend",
+        "frontend",
+        "package.json",
+        "render.yaml",
+        "test-e2e-journey.js",
+        "vercel.json"
+      ]
     },
     {
       "name": "solasafe",
@@ -233,7 +272,12 @@
       "html_url": "https://github.com/Rajath-nayakk/E-Commerce-Web-Application",
       "description": "",
       "primary_language": "PHP",
-      "languages_bytes": {},
+      "languages_bytes": {
+        "PHP": 389553,
+        "CSS": 19936,
+        "JavaScript": 11228,
+        "Hack": 1609
+      },
       "default_branch": "main",
       "private": false,
       "fork": false,
@@ -246,12 +290,23 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 5827,
-      "has_readme": false,
-      "has_docs": false,
-      "has_tests": false,
+      "has_readme": true,
+      "has_docs": true,
+      "has_tests": true,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        ".env.example",
+        ".gitignore",
+        "README.md",
+        "app",
+        "database",
+        "docs",
+        "package.json",
+        "public",
+        "scripts",
+        "tests"
+      ]
     },
     {
       "name": "cyber",
@@ -371,7 +426,21 @@
       "html_url": "https://github.com/Rajath-nayakk/rocketride-server",
       "description": "High-performance AI pipeline engine with a C++ core and 50+ Python-extensible nodes. Build, debug, and scale LLM workflows with 13+ model providers, 8+ vector databases, and agent orchestration, all from your IDE. Includes VS Code extension, TypeScript/Python SDKs, and Docker deployment.",
       "primary_language": null,
-      "languages_bytes": {},
+      "languages_bytes": {
+        "Python": 17917001,
+        "TypeScript": 8747083,
+        "C++": 6697386,
+        "JavaScript": 903165,
+        "Java": 225698,
+        "C": 189129,
+        "CSS": 120648,
+        "CMake": 115050,
+        "Shell": 68327,
+        "ANTLR": 23610,
+        "HTML": 13521,
+        "Go Template": 5402,
+        "Batchfile": 1751
+      },
       "default_branch": "develop",
       "private": false,
       "fork": true,
@@ -384,12 +453,95 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 133176,
-      "has_readme": false,
-      "has_docs": false,
-      "has_tests": false,
-      "ci_workflows": [],
+      "has_readme": true,
+      "has_docs": true,
+      "has_tests": true,
+      "ci_workflows": [
+        "_build.yaml",
+        "_docker.yaml",
+        "_init.yaml",
+        "_release.yaml",
+        "check-externals.yml",
+        "ci.yml",
+        "discord-discussions.yml",
+        "discord-issues.yml",
+        "discord-pr.yml",
+        "docs-schemas.yml",
+        "docs.yml",
+        "experimental-release.yaml",
+        "issue-self-assign.yml",
+        "lock-node-deps.yml",
+        "n8n-nodes-ci.yml",
+        "n8n-nodes-release.yml",
+        "os-matrix.yml",
+        "pipe-diff.yml",
+        "pr-checks.yml",
+        "prerelease.yaml",
+        "release-backmerge.yml",
+        "release-stall-check.yml",
+        "release.yaml",
+        "scorecard.yml",
+        "scripts",
+        "stale.yml",
+        "storage-cleanup.yml",
+        "sync-models.yml"
+      ],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        ".claude",
+        ".coderabbit.yaml",
+        ".config",
+        ".cursorrules",
+        ".devcontainer",
+        ".editorconfig",
+        ".env.template",
+        ".git-blame-ignore-revs",
+        ".gitattributes",
+        ".github",
+        ".gitignore",
+        ".gitleaks.toml",
+        ".gitleaksignore",
+        ".prettierignore",
+        ".prettierrc",
+        ".vscode",
+        "AGENTS.md",
+        "CHANGELOG.md",
+        "CODE_OF_CONDUCT.md",
+        "CONTRIBUTING.md",
+        "GOVERNANCE.md",
+        "LICENSE",
+        "NOTICE",
+        "README.md",
+        "RELEASE.md",
+        "SECURITY.md",
+        "apps",
+        "builder",
+        "builder.cmd",
+        "deploy",
+        "docker",
+        "docs",
+        "eslint.config.mjs",
+        "examples",
+        "glama.json",
+        "lefthook.yml",
+        "nodes",
+        "package.json",
+        "packages",
+        "patches",
+        "pipelines",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "pyproject.toml",
+        "renovate.json",
+        "scripts",
+        "test",
+        "testdata",
+        "tests",
+        "tools",
+        "tsconfig.json",
+        "tsconfig.scripts.json",
+        "user.template.json"
+      ]
     },
     {
       "name": "Bhuvirakshan",
@@ -592,7 +744,11 @@
       "html_url": "https://github.com/Rajath-nayakk/hackhub",
       "description": "",
       "primary_language": "TypeScript",
-      "languages_bytes": {},
+      "languages_bytes": {
+        "TypeScript": 330326,
+        "JavaScript": 118582,
+        "CSS": 1158
+      },
       "default_branch": "main",
       "private": false,
       "fork": false,
@@ -605,12 +761,20 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 425,
-      "has_readme": false,
+      "has_readme": true,
       "has_docs": false,
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        ".gitignore",
+        "README.md",
+        "backend",
+        "frontend",
+        "package-lock.json",
+        "package.json",
+        "render.yaml"
+      ]
     },
     {
       "name": "hackerrank-orchestrate-october26",
@@ -618,7 +782,9 @@
       "html_url": "https://github.com/Rajath-nayakk/hackerrank-orchestrate-october26",
       "description": "",
       "primary_language": "Python",
-      "languages_bytes": {},
+      "languages_bytes": {
+        "Python": 133902
+      },
       "default_branch": "main",
       "private": false,
       "fork": false,
@@ -631,12 +797,28 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 2056,
-      "has_readme": false,
-      "has_docs": false,
-      "has_tests": false,
+      "has_readme": true,
+      "has_docs": true,
+      "has_tests": true,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        ".gitignore",
+        "AGENTS.md",
+        "CLAUDE.md",
+        "README.md",
+        "agent_trace_instructions.md",
+        "code.zip",
+        "code",
+        "dataset",
+        "docs",
+        "evaluation",
+        "log.txt",
+        "output.csv",
+        "problem_statement.md",
+        "scratch",
+        "tests"
+      ]
     },
     {
       "name": "nasiko",
@@ -644,7 +826,21 @@
       "html_url": "https://github.com/Rajath-nayakk/nasiko",
       "description": "The Open Runtime for AI Agents",
       "primary_language": null,
-      "languages_bytes": {},
+      "languages_bytes": {
+        "Rust": 11403694,
+        "TypeScript": 7897714,
+        "Python": 1548774,
+        "Go": 123800,
+        "JavaScript": 103392,
+        "CSS": 49647,
+        "PLpgSQL": 46424,
+        "HTML": 32606,
+        "Dockerfile": 18637,
+        "Jupyter Notebook": 12656,
+        "Shell": 10083,
+        "Just": 10060,
+        "PowerShell": 3663
+      },
       "default_branch": "main",
       "private": false,
       "fork": true,
@@ -657,12 +853,62 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 33814,
-      "has_readme": false,
-      "has_docs": false,
+      "has_readme": true,
+      "has_docs": true,
       "has_tests": false,
-      "ci_workflows": [],
+      "ci_workflows": [
+        "notify-private.yml"
+      ],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        ".dockerignore",
+        ".env.example",
+        ".github",
+        ".gitignore",
+        ".sync-manifest",
+        ".sync-marker",
+        "CONTRIBUTING.md",
+        "Cargo.lock",
+        "Cargo.toml",
+        "LICENSE",
+        "README.md",
+        "agent-proxy",
+        "agents",
+        "auth",
+        "bench-support",
+        "bench",
+        "cli",
+        "coding-policy",
+        "compress",
+        "config",
+        "docker-compose.desktop.yml",
+        "docker-compose.infra.yml",
+        "docker-compose.yml",
+        "docs",
+        "flow",
+        "gateway",
+        "github",
+        "hitl",
+        "init-databases.sql",
+        "justfile",
+        "llm-router",
+        "mcp-gateway",
+        "migrations",
+        "observability",
+        "oci",
+        "orchestrator",
+        "pricing",
+        "react-agent",
+        "runtime",
+        "savings",
+        "scripts",
+        "secrets",
+        "server",
+        "tool-compact",
+        "types",
+        "ui",
+        "utils"
+      ]
     },
     {
       "name": "rajath-portfolio",
@@ -670,7 +916,11 @@
       "html_url": "https://github.com/Rajath-nayakk/rajath-portfolio",
       "description": "",
       "primary_language": "TypeScript",
-      "languages_bytes": {},
+      "languages_bytes": {
+        "TypeScript": 211549,
+        "CSS": 2645,
+        "JavaScript": 465
+      },
       "default_branch": "main",
       "private": false,
       "fork": false,
@@ -683,12 +933,23 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 1781,
-      "has_readme": false,
+      "has_readme": true,
       "has_docs": false,
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        ".gitignore",
+        "AGENTS.md",
+        "README.md",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package-lock.json",
+        "package.json",
+        "public",
+        "src",
+        "tsconfig.json"
+      ]
     },
     {
       "name": "Movie-ticket-booking",
@@ -696,7 +957,11 @@
       "html_url": "https://github.com/Rajath-nayakk/Movie-ticket-booking",
       "description": "",
       "primary_language": "JavaScript",
-      "languages_bytes": {},
+      "languages_bytes": {
+        "JavaScript": 43334,
+        "CSS": 11193,
+        "HTML": 871
+      },
       "default_branch": "main",
       "private": false,
       "fork": false,
@@ -710,11 +975,15 @@
       "forks_count": 0,
       "size_kb": 85,
       "has_readme": false,
-      "has_docs": false,
+      "has_docs": true,
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        "backend",
+        "docs",
+        "frontend"
+      ]
     },
     {
       "name": "smartmart-api",
@@ -722,7 +991,9 @@
       "html_url": "https://github.com/Rajath-nayakk/smartmart-api",
       "description": "",
       "primary_language": "JavaScript",
-      "languages_bytes": {},
+      "languages_bytes": {
+        "JavaScript": 10100
+      },
       "default_branch": "main",
       "private": false,
       "fork": false,
@@ -735,12 +1006,21 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 20,
-      "has_readme": false,
+      "has_readme": true,
       "has_docs": false,
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        ".env.example",
+        ".gitignore",
+        "README.md",
+        "package-lock.json",
+        "package.json",
+        "postman",
+        "server.js",
+        "src"
+      ]
     },
     {
       "name": "Gym_backend",
@@ -748,7 +1028,9 @@
       "html_url": "https://github.com/Rajath-nayakk/Gym_backend",
       "description": "",
       "primary_language": "JavaScript",
-      "languages_bytes": {},
+      "languages_bytes": {
+        "JavaScript": 74387
+      },
       "default_branch": "main",
       "private": false,
       "fork": false,
@@ -761,12 +1043,23 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 24,
-      "has_readme": false,
+      "has_readme": true,
       "has_docs": false,
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        "Membership.js",
+        "README.md",
+        "Workout.js",
+        "attendanceRoutes.js",
+        "authMiddleware.js",
+        "authRoutes.js",
+        "membershipRoutes.js",
+        "package-lock.json",
+        "package.json",
+        "server.js"
+      ]
     },
     {
       "name": "gym-backend",
@@ -774,7 +1067,9 @@
       "html_url": "https://github.com/Rajath-nayakk/gym-backend",
       "description": "",
       "primary_language": null,
-      "languages_bytes": {},
+      "languages_bytes": {
+        "JavaScript": 39173
+      },
       "default_branch": "main",
       "private": false,
       "fork": true,
@@ -787,12 +1082,21 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 26,
-      "has_readme": false,
+      "has_readme": true,
       "has_docs": false,
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        ".gitignore",
+        "README.md",
+        "middleware",
+        "models",
+        "package-lock.json",
+        "package.json",
+        "routes",
+        "server.js"
+      ]
     },
     {
       "name": "skillassignment",
@@ -818,7 +1122,9 @@
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        "assignment-system-main.zip"
+      ]
     },
     {
       "name": "student-API",
@@ -826,7 +1132,9 @@
       "html_url": "https://github.com/Rajath-nayakk/student-API",
       "description": "",
       "primary_language": "JavaScript",
-      "languages_bytes": {},
+      "languages_bytes": {
+        "JavaScript": 4172
+      },
       "default_branch": "main",
       "private": false,
       "fork": false,
@@ -839,12 +1147,15 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 2,
-      "has_readme": false,
+      "has_readme": true,
       "has_docs": false,
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        "README.md",
+        "server.js"
+      ]
     },
     {
       "name": "portfolio",
@@ -852,7 +1163,10 @@
       "html_url": "https://github.com/Rajath-nayakk/portfolio",
       "description": "",
       "primary_language": "HTML",
-      "languages_bytes": {},
+      "languages_bytes": {
+        "HTML": 6746,
+        "CSS": 2648
+      },
       "default_branch": "main",
       "private": false,
       "fork": false,
@@ -870,7 +1184,15 @@
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        "about.html",
+        "achievements.html",
+        "contact.html",
+        "images.png.png",
+        "index.html",
+        "projects.html",
+        "style.css"
+      ]
     },
     {
       "name": "rajath",
@@ -930,7 +1252,9 @@
       "html_url": "https://github.com/Rajath-nayakk/hello",
       "description": "",
       "primary_language": "HTML",
-      "languages_bytes": {},
+      "languages_bytes": {
+        "HTML": 1538
+      },
       "default_branch": "main",
       "private": false,
       "fork": false,
@@ -948,7 +1272,9 @@
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        "background.html"
+      ]
     },
     {
       "name": "secondrepo",
@@ -995,12 +1321,14 @@
       "stargazers_count": 0,
       "forks_count": 0,
       "size_kb": 0,
-      "has_readme": false,
+      "has_readme": true,
       "has_docs": false,
       "has_tests": false,
       "ci_workflows": [],
       "releases": [],
-      "root_entries": []
+      "root_entries": [
+        "README.md"
+      ]
     }
   ]
 }
