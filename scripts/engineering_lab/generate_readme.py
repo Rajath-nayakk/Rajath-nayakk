@@ -222,6 +222,7 @@ Original Next.js 15 / TypeScript **Solana Devnet** assistant that compiles natur
   </tr>
 </table>
 
+- **[BadgeForge](https://github.com/Rajath-nayakk/BadgeForge)** &mdash; Find open issues, check how easy it is to contribute to a repository, and estimate progress toward GitHub achievements. [Ask a question](https://github.com/Rajath-nayakk/BadgeForge/discussions/categories/q-a)
 - **[Bhuvirakshan](https://github.com/Rajath-nayakk/Bhuvirakshan)** &mdash; Geospatial AI conservation prototype combining Siamese U-Net change detection, acoustic events, risk fusion, and FastAPI/Leaflet APIs (8 pytest modules).
 - **[TaskBuddy](https://github.com/Rajath-nayakk/Task-Management-Application)** ([Live](https://frontend-ten-ashen-s5jgsdkqkc.vercel.app)) &mdash; Real-time task orchestration platform built with React, Express, and Socket.IO.
 - **[Personal Portfolio](https://github.com/Rajath-nayakk/rajath-portfolio)** ([Live](https://rajath-portfolio-ashen.vercel.app)) &mdash; Companion Next.js developer showcase with scroll motion and editorial typography.
