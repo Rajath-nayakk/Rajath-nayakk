@@ -213,7 +213,7 @@ Original Next.js 15 / TypeScript **Solana Devnet** assistant that compiles natur
 </picture>
 </div>
 
-<sub>Snapshot across <strong>35</strong> public repositories (28 original, 7 forked) and <strong>5,324</strong> contributions (2025-12-14 &ndash; 2026-12-13). Contribution counts cover multiple types of GitHub activity and are not commit counts or measures of skill.</sub>
+<sub>Snapshot across <strong>35</strong> public repositories (28 original, 7 forked) and <strong>5,324</strong> contributions (2025-12-14 &ndash; 2026-12-14). Contribution counts cover multiple types of GitHub activity and are not commit counts or measures of skill.</sub>
 
 ---
 
