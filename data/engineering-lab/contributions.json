@@ -1,12 +1,12 @@
 {
-  "collected_at": "2026-12-27T10:43:43.940781+00:00",
+  "collected_at": "2026-12-28T12:28:36.951501+00:00",
   "username": "Rajath-nayakk",
   "source": "github_graphql",
   "start_date": "2025-12-28",
-  "end_date": "2026-12-27",
+  "end_date": "2026-12-28",
   "total_contributions": 5325,
   "active_days": 76,
-  "total_days": 365,
+  "total_days": 366,
   "max_single_day": {
     "date": "2026-10-25",
     "count": 3886
@@ -2307,6 +2307,12 @@
         "count": 0,
         "color": "#ebedf0",
         "week": 52
+      },
+      {
+        "date": "2026-12-28",
+        "count": 0,
+        "color": "#ebedf0",
+        "week": 52
       }
     ]
   ],
@@ -4497,6 +4503,12 @@
     },
     {
       "date": "2026-12-27",
+      "count": 0,
+      "color": "#ebedf0",
+      "week": 52
+    },
+    {
+      "date": "2026-12-28",
       "count": 0,
       "color": "#ebedf0",
       "week": 52

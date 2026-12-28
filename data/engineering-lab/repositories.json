@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-27T10:43:43.371003+00:00",
+  "collected_at": "2026-12-28T12:28:36.264159+00:00",
   "source": "github_rest_api",
   "username": "Rajath-nayakk",
   "user": {
@@ -51,13 +51,13 @@
       "fork": false,
       "created_at": "2026-08-31T16:40:25Z",
       "updated_at": "2026-11-28T14:12:22Z",
-      "pushed_at": "2026-12-26T10:37:42Z",
+      "pushed_at": "2026-12-27T10:43:45Z",
       "license": null,
       "homepage": "",
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
-      "size_kb": 36029,
+      "size_kb": 36045,
       "has_readme": true,
       "has_docs": true,
       "has_tests": true,
